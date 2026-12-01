@@ -1,0 +1,65 @@
+{
+  "id": "background-aurora-veil",
+  "title": "Aurora Veil Background",
+  "component": "AuroraVeilBackground",
+  "kind": "background",
+  "family": "base",
+  "license": "MIT",
+  "files": ["AuroraVeilBackground.tsx", "index.ts", "LICENSE", "README.md"],
+  "registryDependencies": ["base-background", "base-theme"],
+  "platforms": {
+    "ios": "unverified",
+    "android": "unverified",
+    "web": "unverified"
+  },
+  "tags": [
+    "family-base",
+    "background",
+    "screen-onboarding",
+    "style-aurora",
+    "animated"
+  ],
+  "expoSdk": 58,
+  "dependencies": {},
+  "background": {
+    "schemaVersion": 1,
+    "screens": {
+      "primary": "onboarding",
+      "secondary": ["sign-in", "paywall"]
+    },
+    "direction": "expressive-light",
+    "tone": ["vivid", "optimistic", "creative"],
+    "energy": "high",
+    "contentDensity": "medium",
+    "artSlot": {
+      "anchor": "top",
+      "y0": 0.08,
+      "y1": 0.46
+    },
+    "keywords": ["aurora", "gradient veil", "color wash", "welcome", "hero"],
+    "useWhen": [
+      "A welcome or first onboarding step that should feel bright and alive.",
+      "Simple artwork or an app icon in the top half, headline and CTA in the bottom half.",
+      "The app wants a confident, colorful first impression in either mode."
+    ],
+    "avoidWhen": [
+      "The top artwork is already a busy, saturated illustration: the two compete.",
+      "Text must sit in the top half of the screen.",
+      "The brief asks for quiet, minimal or corporate."
+    ],
+    "pairsWith": [
+      "background-prism-rays",
+      "background-ribbon-waves",
+      "background-night-mesh"
+    ],
+    "blockFit": {
+      "base-onboarding-block": {
+        "status": "fits",
+        "conditions": [
+          "Pass it as the block's `background` prop; the header and all text sit on the opaque sheet below `sheetTop`.",
+          "Use `sheetTop=0.5` to reveal the artwork above the recipe's calm zone (starts at y = 0.5); short containers automatically move the sheet up to 0.2."
+        ]
+      }
+    }
+  }
+}

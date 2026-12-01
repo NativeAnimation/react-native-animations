@@ -14,10 +14,12 @@ import {
   useBaseTheme,
   type BaseTheme,
 } from '../base-theme';
-import React, { useEffect } from 'react';
+import React, { useEffect, useState } from 'react';
 import {
   KeyboardAvoidingView,
   Platform,
+  StyleSheet,
+  type LayoutChangeEvent,
   Text,
   View,
   type StyleProp,
@@ -27,6 +29,10 @@ import {
 import { BaseHeader } from '../base-header';
 
 export type BlockProps = {
+  /** Decorative hero artwork above an opaque content sheet. */
+  background?: React.ReactNode;
+  /** Sheet start as a height fraction, clamped to 0.2–0.7; only used with background. */
+  sheetTop?: number;
   /** Host-provided safe-area insets. */
   insets?: { top?: number; bottom?: number };
   /** Overrides the shared family theme, including nested controls. */
@@ -67,9 +73,75 @@ export function BlockFrame({
   const onScroll = useAnimatedScrollHandler((event) => {
     scrollY.set(event.contentOffset.y);
   });
+  const hasBackground = props.background != null && props.background !== false;
+  const [height, setHeight] = useState(0);
+  const requestedTop = props.sheetTop ?? 0.42;
+  const fraction = Math.max(
+    0.2,
+    Math.min(0.7, Number.isNaN(requestedTop) ? 0.42 : requestedTop),
+  );
+  const effectiveTop =
+    height > 0 && height * (1 - fraction) < 360 ? 0.2 : fraction;
+  const measureHeight = (event: LayoutChangeEvent) => {
+    setHeight(event.nativeEvent.layout.height);
+  };
+  const content = (
+    <>
+      <BaseHeader
+        title={title}
+        subtitle={subtitle}
+        largeTitle={largeTitle}
+        align="left"
+        scrollY={scrollY}
+        topInset={hasBackground ? 0 : (props.insets?.top ?? 0)}
+        {...(hasBackground
+          ? { style: { backgroundColor: 'transparent' } }
+          : {})}
+        onBack={props.onBack}
+        backLabel={props.backLabel}
+        actions={actions}
+      />
+      {scroll ? (
+        <Animated.ScrollView
+          onScroll={onScroll}
+          scrollEventThrottle={16}
+          style={{ flex: 1 }}
+          keyboardShouldPersistTaps="handled"
+          keyboardDismissMode="on-drag"
+          showsVerticalScrollIndicator={false}
+          contentContainerStyle={{
+            flexGrow: 1,
+            padding: theme.space[4],
+            paddingBottom: (props.insets?.bottom ?? 0) + theme.space[6],
+            gap: theme.space[6],
+            width: '100%',
+            maxWidth: 640,
+            alignSelf: 'center',
+          }}
+        >
+          {children}
+        </Animated.ScrollView>
+      ) : (
+        <View
+          style={{
+            flex: 1,
+            minHeight: 0,
+            paddingHorizontal: theme.space[4],
+            paddingBottom: props.insets?.bottom ?? 0,
+            width: '100%',
+            maxWidth: 640,
+            alignSelf: 'center',
+          }}
+        >
+          {children}
+        </View>
+      )}
+    </>
+  );
   return (
     <BaseThemeProvider theme={theme}>
       <KeyboardAvoidingView
+        {...(hasBackground ? { onLayout: measureHeight } : {})}
         behavior={
           Platform.OS === 'ios'
             ? 'padding'
@@ -78,55 +150,53 @@ export function BlockFrame({
               : undefined
         }
         style={[
-          { flex: 1, minHeight: 0, backgroundColor: theme.colors.background },
+          {
+            flex: 1,
+            minHeight: 0,
+            backgroundColor: hasBackground
+              ? 'transparent'
+              : theme.colors.background,
+          },
           props.style,
         ]}
       >
-        <BaseHeader
-          title={title}
-          subtitle={subtitle}
-          largeTitle={largeTitle}
-          align="left"
-          scrollY={scrollY}
-          topInset={props.insets?.top ?? 0}
-          onBack={props.onBack}
-          backLabel={props.backLabel}
-          actions={actions}
-        />
-        {scroll ? (
-          <Animated.ScrollView
-            onScroll={onScroll}
-            scrollEventThrottle={16}
-            style={{ flex: 1 }}
-            keyboardShouldPersistTaps="handled"
-            keyboardDismissMode="on-drag"
-            showsVerticalScrollIndicator={false}
-            contentContainerStyle={{
-              flexGrow: 1,
-              padding: theme.space[4],
-              paddingBottom: (props.insets?.bottom ?? 0) + theme.space[6],
-              gap: theme.space[6],
-              width: '100%',
-              maxWidth: 640,
-              alignSelf: 'center',
-            }}
-          >
-            {children}
-          </Animated.ScrollView>
+        {hasBackground ? (
+          <>
+            <View
+              pointerEvents="none"
+              accessibilityElementsHidden
+              importantForAccessibility="no-hide-descendants"
+              aria-hidden={true}
+              style={StyleSheet.absoluteFill}
+            >
+              {props.background}
+            </View>
+            <View style={{ flex: 1, minHeight: 0 }} onLayout={measureHeight}>
+              <View
+                pointerEvents="none"
+                style={{
+                  height:
+                    height > 0 ? effectiveTop * height : `${fraction * 100}%`,
+                }}
+              />
+              <View
+                style={{
+                  flex: 1,
+                  minHeight: 0,
+                  backgroundColor: theme.colors.background,
+                  borderTopLeftRadius: theme.radius.xl * 1.5,
+                  borderTopRightRadius: theme.radius.xl * 1.5,
+                  borderTopWidth: StyleSheet.hairlineWidth,
+                  borderTopColor: theme.colors.border,
+                  overflow: 'hidden',
+                }}
+              >
+                {content}
+              </View>
+            </View>
+          </>
         ) : (
-          <View
-            style={{
-              flex: 1,
-              minHeight: 0,
-              paddingHorizontal: theme.space[4],
-              paddingBottom: props.insets?.bottom ?? 0,
-              width: '100%',
-              maxWidth: 640,
-              alignSelf: 'center',
-            }}
-          >
-            {children}
-          </View>
+          content
         )}
       </KeyboardAvoidingView>
     </BaseThemeProvider>

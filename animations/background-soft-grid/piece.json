@@ -1,0 +1,55 @@
+{
+  "id": "background-soft-grid",
+  "title": "Soft Grid Background",
+  "component": "SoftGridBackground",
+  "kind": "background",
+  "family": "base",
+  "license": "MIT",
+  "files": ["SoftGridBackground.tsx", "index.ts", "LICENSE", "README.md"],
+  "registryDependencies": ["base-background", "base-theme"],
+  "platforms": {
+    "ios": "unverified",
+    "android": "unverified",
+    "web": "unverified"
+  },
+  "tags": ["family-base", "background", "screen-empty-state", "style-grid"],
+  "expoSdk": 58,
+  "dependencies": {},
+  "background": {
+    "schemaVersion": 1,
+    "screens": {
+      "primary": "empty-state",
+      "secondary": ["splash"]
+    },
+    "direction": "precise-geometry",
+    "tone": ["structured", "calm", "neutral"],
+    "energy": "low",
+    "contentDensity": "medium",
+    "artSlot": {
+      "anchor": "center",
+      "y0": 0.3,
+      "y1": 0.48
+    },
+    "keywords": [
+      "grid",
+      "empty state",
+      "no results",
+      "nothing here",
+      "placeholder"
+    ],
+    "useWhen": [
+      "Centered empty states: icon, short message and one action in the middle of the screen.",
+      "Lists, inboxes, dashboards or search with no results; always static."
+    ],
+    "avoidWhen": [
+      "A CTA pinned to the bottom edge without its own surface (outside the 0.225–0.775 zone).",
+      "Content laid out top-to-bottom rather than centered."
+    ],
+    "pairsWith": [
+      "background-quiet-grid",
+      "background-orbit-rings",
+      "background-paper-dots"
+    ],
+    "blockFit": {}
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "background-soft-mesh",
+  "title": "Soft Mesh Background",
+  "component": "SoftMeshBackground",
+  "kind": "background",
+  "family": "base",
+  "license": "MIT",
+  "files": ["SoftMeshBackground.tsx", "index.ts", "LICENSE", "README.md"],
+  "registryDependencies": ["base-background", "base-theme"],
+  "platforms": {
+    "ios": "unverified",
+    "android": "unverified",
+    "web": "unverified"
+  },
+  "tags": ["family-base", "background", "screen-paywall", "style-mesh"],
+  "expoSdk": 58,
+  "dependencies": {},
+  "background": {
+    "schemaVersion": 1,
+    "screens": {
+      "primary": "paywall",
+      "secondary": ["onboarding", "sign-in"]
+    },
+    "direction": "soft-atmosphere",
+    "tone": ["calm", "premium", "gentle"],
+    "energy": "low",
+    "contentDensity": "high",
+    "artSlot": {
+      "anchor": "top",
+      "y0": 0.06,
+      "y1": 0.46
+    },
+    "keywords": [
+      "mesh gradient",
+      "soft gradient",
+      "pastel",
+      "subscription",
+      "pricing"
+    ],
+    "useWhen": [
+      "Paywalls that should feel premium and trustworthy rather than loud.",
+      "Plan cards, price and CTA in the bottom half; title or icon on top.",
+      "No motion wanted: it is static by default (opt in with `animated` for a slow drift)."
+    ],
+    "avoidWhen": [
+      "Text placed freely over the colorful top half.",
+      "The brief asks for an immersive, dramatic or dark-first look (use Night Mesh)."
+    ],
+    "pairsWith": ["background-horizon-fade", "background-glass-blobs"],
+    "blockFit": {
+      "base-plans-block": {
+        "status": "fits",
+        "conditions": [
+          "Pass it as the block's `background` prop; the header and all text sit on the opaque sheet below `sheetTop`.",
+          "Use `sheetTop=0.5` to reveal the artwork above the recipe's calm zone (starts at y = 0.5); short containers automatically move the sheet up to 0.2."
+        ]
+      }
+    }
+  }
+}

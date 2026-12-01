@@ -1,0 +1,29 @@
+{
+  "id": "base-background",
+  "title": "Base Background",
+  "kind": "support",
+  "component": "BaseBackground",
+  "family": "base",
+  "license": "MIT",
+  "files": [
+    "BaseBackground.tsx",
+    "recipe.ts",
+    "contrast.ts",
+    "index.ts",
+    "LICENSE",
+    "README.md"
+  ],
+  "registryDependencies": ["base-theme"],
+  "platforms": {
+    "ios": "unverified",
+    "android": "unverified",
+    "web": "unverified"
+  },
+  "tags": ["family-base", "background", "kind-support"],
+  "expoSdk": 58,
+  "dependencies": {
+    "@shopify/react-native-skia": "2.14.0",
+    "react-native-reanimated": "4.7.1",
+    "react-native-worklets": "0.13.0"
+  }
+}

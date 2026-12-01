@@ -1,0 +1,68 @@
+{
+  "id": "background-ribbon-waves",
+  "title": "Ribbon Waves Background",
+  "component": "RibbonWavesBackground",
+  "kind": "background",
+  "family": "base",
+  "license": "MIT",
+  "files": ["RibbonWavesBackground.tsx", "index.ts", "LICENSE", "README.md"],
+  "registryDependencies": ["base-background", "base-theme"],
+  "platforms": {
+    "ios": "unverified",
+    "android": "unverified",
+    "web": "unverified"
+  },
+  "tags": [
+    "family-base",
+    "background",
+    "screen-onboarding",
+    "style-ribbon",
+    "animated"
+  ],
+  "expoSdk": 58,
+  "dependencies": {},
+  "background": {
+    "schemaVersion": 1,
+    "screens": {
+      "primary": "onboarding",
+      "secondary": ["paywall", "sign-in"]
+    },
+    "direction": "expressive-light",
+    "tone": ["rhythmic", "playful", "energetic"],
+    "energy": "high",
+    "contentDensity": "medium",
+    "artSlot": {
+      "anchor": "top",
+      "y0": 0.08,
+      "y1": 0.44
+    },
+    "keywords": [
+      "waves",
+      "ribbons",
+      "lines",
+      "flow",
+      "music",
+      "audio",
+      "sound"
+    ],
+    "useWhen": [
+      "Music, audio, fitness or habit apps where horizontal flow suggests rhythm or progress.",
+      "Onboarding with little or no top artwork: the ribbons are the artwork."
+    ],
+    "avoidWhen": [
+      "A large top illustration or photo: shapes fight the ribbons.",
+      "Text-heavy screens that need the top half.",
+      "Serious, quiet or professional tools."
+    ],
+    "pairsWith": ["background-aurora-veil", "background-prism-rays"],
+    "blockFit": {
+      "base-onboarding-block": {
+        "status": "fits",
+        "conditions": [
+          "Pass it as the block's `background` prop; the header and all text sit on the opaque sheet below `sheetTop`.",
+          "Use `sheetTop=0.48` to reveal the artwork above the recipe's calm zone (starts at y = 0.48); short containers automatically move the sheet up to 0.2."
+        ]
+      }
+    }
+  }
+}

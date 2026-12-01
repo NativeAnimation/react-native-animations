@@ -1,0 +1,57 @@
+{
+  "id": "background-paper-dots",
+  "title": "Paper Dots Background",
+  "component": "PaperDotsBackground",
+  "kind": "background",
+  "family": "base",
+  "license": "MIT",
+  "files": ["PaperDotsBackground.tsx", "index.ts", "LICENSE", "README.md"],
+  "registryDependencies": ["base-background", "base-theme"],
+  "platforms": {
+    "ios": "unverified",
+    "android": "unverified",
+    "web": "unverified"
+  },
+  "tags": ["family-base", "background", "screen-empty-state", "style-paper"],
+  "expoSdk": 58,
+  "dependencies": {},
+  "background": {
+    "schemaVersion": 1,
+    "screens": {
+      "primary": "empty-state",
+      "secondary": ["onboarding", "sign-in"]
+    },
+    "direction": "editorial-texture",
+    "tone": ["quiet", "editorial", "tactile"],
+    "energy": "low",
+    "contentDensity": "high",
+    "artSlot": {
+      "anchor": "top",
+      "y0": 0.06,
+      "y1": 0.34
+    },
+    "keywords": [
+      "dots",
+      "dot grid",
+      "paper",
+      "notebook",
+      "journal",
+      "notes",
+      "texture"
+    ],
+    "useWhen": [
+      "Empty states in notes, journaling, reading, tasks or writing apps.",
+      "A message and action from about y = 0.40 down, with no motion at all (always static)."
+    ],
+    "avoidWhen": [
+      "Text near the top-right corner where the accent glow sits.",
+      "Bold, colorful or immersive brands: it is intentionally quiet."
+    ],
+    "pairsWith": [
+      "background-soft-grid",
+      "background-horizon-fade",
+      "background-quiet-grid"
+    ],
+    "blockFit": {}
+  }
+}

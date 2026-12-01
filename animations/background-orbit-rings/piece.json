@@ -1,0 +1,61 @@
+{
+  "id": "background-orbit-rings",
+  "title": "Orbit Rings Background",
+  "component": "OrbitRingsBackground",
+  "kind": "background",
+  "family": "base",
+  "license": "MIT",
+  "files": ["OrbitRingsBackground.tsx", "index.ts", "LICENSE", "README.md"],
+  "registryDependencies": ["base-background", "base-theme"],
+  "platforms": {
+    "ios": "unverified",
+    "android": "unverified",
+    "web": "unverified"
+  },
+  "tags": [
+    "family-base",
+    "background",
+    "screen-splash",
+    "style-orbit",
+    "animated"
+  ],
+  "expoSdk": 58,
+  "dependencies": {},
+  "background": {
+    "schemaVersion": 1,
+    "screens": {
+      "primary": "splash",
+      "secondary": ["empty-state"]
+    },
+    "direction": "precise-geometry",
+    "tone": ["technical", "futuristic", "focused"],
+    "energy": "medium",
+    "contentDensity": "low",
+    "artSlot": {
+      "anchor": "center",
+      "y0": 0.4,
+      "y1": 0.6,
+      "centerY": 0.5
+    },
+    "keywords": [
+      "orbit",
+      "rings",
+      "radar",
+      "space",
+      "loading",
+      "launch",
+      "brand mark"
+    ],
+    "useWhen": [
+      "Splash or launch screens with a centered logo or app icon and a short tagline.",
+      "Tech, AI, space, sync or \"connecting…\" moments."
+    ],
+    "avoidWhen": ["Forms or long text.", "Warm, organic or editorial brands."],
+    "pairsWith": [
+      "background-quiet-grid",
+      "background-soft-grid",
+      "background-halo-spotlight"
+    ],
+    "blockFit": {}
+  }
+}

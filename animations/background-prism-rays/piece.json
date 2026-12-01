@@ -1,0 +1,64 @@
+{
+  "id": "background-prism-rays",
+  "title": "Prism Rays Background",
+  "component": "PrismRaysBackground",
+  "kind": "background",
+  "family": "base",
+  "license": "MIT",
+  "files": ["PrismRaysBackground.tsx", "index.ts", "LICENSE", "README.md"],
+  "registryDependencies": ["base-background", "base-theme"],
+  "platforms": {
+    "ios": "unverified",
+    "android": "unverified",
+    "web": "unverified"
+  },
+  "tags": [
+    "family-base",
+    "background",
+    "screen-splash",
+    "style-prism",
+    "animated"
+  ],
+  "expoSdk": 58,
+  "dependencies": {},
+  "background": {
+    "schemaVersion": 1,
+    "screens": {
+      "primary": "splash",
+      "secondary": []
+    },
+    "direction": "expressive-light",
+    "tone": ["bold", "celebratory", "energetic"],
+    "energy": "high",
+    "contentDensity": "low",
+    "artSlot": {
+      "anchor": "center",
+      "y0": 0.4,
+      "y1": 0.6,
+      "centerY": 0.49
+    },
+    "keywords": [
+      "rays",
+      "sunburst",
+      "prism",
+      "light beams",
+      "launch",
+      "brand reveal",
+      "celebration"
+    ],
+    "useWhen": [
+      "Splash or brand-reveal screens with a centered mark and at most one short line.",
+      "Expressive brands that already use Aurora Veil or Ribbon Waves elsewhere."
+    ],
+    "avoidWhen": [
+      "More than a logo and a short line: the calm zone is only 0.33–0.67.",
+      "Calm, clinical or professional contexts."
+    ],
+    "pairsWith": [
+      "background-aurora-veil",
+      "background-ribbon-waves",
+      "background-night-mesh"
+    ],
+    "blockFit": {}
+  }
+}

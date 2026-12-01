@@ -38,18 +38,44 @@ import { BaseSignInBlock } from './base-sign-in-block';
   onRegister={openRegistration}
   providers={[
     { id: 'work', label: 'Continue with work account', icon: workIcon },
-    { id: 'personal', label: 'Continue with personal account', icon: personalIcon },
+    {
+      id: 'personal',
+      label: 'Continue with personal account',
+      icon: personalIcon,
+    },
   ]}
   onProvider={openProvider}
   loading={pending}
   error={error}
   insets={insets}
-/>
+/>;
 ```
 
 Wrap your app in `BaseThemeProvider` from `base-theme` to choose light/dark and neutral, blue, green, or violet accents. A `theme` prop overrides the provider and is inherited by nested controls, sheets, and dialogs. Place the block inside a bounded container with `flex: 1`; screens scroll vertically when space is limited. Supply safe-area insets from the host.
 
 `SignInValues` contains `email`, `password`, and `remember`. The host authenticates, sets `step`, and supplies `loading`/`error`. Returning to credentials requests `onStepChange`; update the controlled step in response. Provider icons belong to the host. The default provider buttons use generic text only.
+
+## With a background
+
+Install the background separately with `npx nativeanimation add background-quiet-grid` or the MCP `add_background` tool.
+Pass it through `background` so the artwork stays above an opaque theme sheet; the header and all content sit on the
+sheet, where the background's calm zone does not apply. Both inherit the block theme.
+
+```tsx
+import { BaseSignInBlock } from './base-sign-in-block';
+import { QuietGridBackground } from './background-quiet-grid';
+
+<BaseSignInBlock
+  background={<QuietGridBackground />}
+  sheetTop={0.5}
+  insets={insets}
+/>;
+```
+
+`sheetTop` defaults to `0.42` and is clamped to `0.2–0.7`. It is ignored without `background`. A value of `0.5` reveals
+the artwork above this background's calm zone. When the sheet would have less than 360 px of available height, it
+starts at `0.2` instead. Content scrolls within the sheet, including when the keyboard reduces the available space.
+Omit `background` to keep the original screen layout.
 
 ### Use with an agent
 
@@ -57,28 +83,30 @@ Wrap your app in `BaseThemeProvider` from `base-theme` to choose light/dark and 
 
 ## Props
 
-| Prop | Type | Default | Description |
-|---|---|---|---|
-| `copy` | `Partial<copy>` | `Northwind copy` | All headings, labels, templates, accessible names, and validation messages. |
-| `values / defaultValues` | `SignInValues / Partial<SignInValues>` | `empty credentials, remember=false` | Controlled or initial email, password, and remember values. |
-| `onValuesChange` | `(values: SignInValues) => void` | `—` | Receives every form edit. |
-| `onSubmit` | `(values: SignInValues) => void` | `—` | Receives validated values with trimmed email. |
-| `step` | `credentials or verification` | `credentials` | Host-controlled authentication step. |
-| `onStepChange` | `(step: SignInStep) => void` | `—` | Requests credentials when Use another email is pressed. |
-| `code / onCodeChange` | `string / (code: string) => void` | `empty / —` | Controlled OTP, or local text when code is omitted. |
-| `onVerify / onResend` | `(code: string) => void / () => void` | `—` | Explicit code submit and resend callbacks. |
-| `resendSeconds` | `number` | `30` | Seconds to wait after entering verification or resending. |
-| `minimumPasswordLength` | `number` | `8` | Default password-length policy. |
-| `validate` | `(values) => { email?: string; password?: string }` | `default email/length policy` | Return localized field errors; empty object means valid. |
-| `providers` | `SignInProvider[]` | `work and personal accounts` | Each has id, label, optional ReactNode icon. [] hides the separator and providers. |
-| `onProvider` | `(id: string) => void` | `—` | Host starts the chosen provider flow. |
-| `onForgotPassword / onRegister` | `() => void` | `—` | Host handles recovery and registration. |
-| `insets` | `{ top?: number; bottom?: number }` | `0 / 0` | Host safe-area insets; no internal SafeAreaView. |
-| `theme` | `BaseTheme` | `nearest provider` | Full shared theme override inherited by every nested control. |
-| `onBack / backLabel` | `() => void / string` | `— / Back` | Optional host back action and its accessible name. |
-| `loading / error` | `boolean / string` | `false / —` | Host pending state and failure message. |
-| `testID` | `string` | `piece ID` | Stable identifier on the screen primary action. |
-| `style` | `StyleProp<ViewStyle>` | `flex: 1` | Container override. |
+| Prop                            | Type                                                | Default                             | Description                                                                                                                     |
+| ------------------------------- | --------------------------------------------------- | ----------------------------------- | ------------------------------------------------------------------------------------------------------------------------------- |
+| `copy`                          | `Partial<copy>`                                     | `Northwind copy`                    | All headings, labels, templates, accessible names, and validation messages.                                                     |
+| `values / defaultValues`        | `SignInValues / Partial<SignInValues>`              | `empty credentials, remember=false` | Controlled or initial email, password, and remember values.                                                                     |
+| `onValuesChange`                | `(values: SignInValues) => void`                    | `—`                                 | Receives every form edit.                                                                                                       |
+| `onSubmit`                      | `(values: SignInValues) => void`                    | `—`                                 | Receives validated values with trimmed email.                                                                                   |
+| `step`                          | `credentials or verification`                       | `credentials`                       | Host-controlled authentication step.                                                                                            |
+| `onStepChange`                  | `(step: SignInStep) => void`                        | `—`                                 | Requests credentials when Use another email is pressed.                                                                         |
+| `code / onCodeChange`           | `string / (code: string) => void`                   | `empty / —`                         | Controlled OTP, or local text when code is omitted.                                                                             |
+| `onVerify / onResend`           | `(code: string) => void / () => void`               | `—`                                 | Explicit code submit and resend callbacks.                                                                                      |
+| `resendSeconds`                 | `number`                                            | `30`                                | Seconds to wait after entering verification or resending.                                                                       |
+| `minimumPasswordLength`         | `number`                                            | `8`                                 | Default password-length policy.                                                                                                 |
+| `validate`                      | `(values) => { email?: string; password?: string }` | `default email/length policy`       | Return localized field errors; empty object means valid.                                                                        |
+| `providers`                     | `SignInProvider[]`                                  | `work and personal accounts`        | Each has id, label, optional ReactNode icon. [] hides the separator and providers.                                              |
+| `onProvider`                    | `(id: string) => void`                              | `—`                                 | Host starts the chosen provider flow.                                                                                           |
+| `onForgotPassword / onRegister` | `() => void`                                        | `—`                                 | Host handles recovery and registration.                                                                                         |
+| `background`                    | `React.ReactNode`                                   | `—`                                 | Decorative hero artwork above an opaque sheet containing the header and all content.                                            |
+| `sheetTop`                      | `number`                                            | `0.42`                              | Sheet start as a height fraction, clamped to 0.2–0.7; moves to 0.2 if less than 360 px would remain. Only used with background. |
+| `insets`                        | `{ top?: number; bottom?: number }`                 | `0 / 0`                             | Host safe-area insets; no internal SafeAreaView.                                                                                |
+| `theme`                         | `BaseTheme`                                         | `nearest provider`                  | Full shared theme override inherited by every nested control.                                                                   |
+| `onBack / backLabel`            | `() => void / string`                               | `— / Back`                          | Optional host back action and its accessible name.                                                                              |
+| `loading / error`               | `boolean / string`                                  | `false / —`                         | Host pending state and failure message.                                                                                         |
+| `testID`                        | `string`                                            | `piece ID`                          | Stable identifier on the screen primary action.                                                                                 |
+| `style`                         | `StyleProp<ViewStyle>`                              | `flex: 1`                           | Container override.                                                                                                             |
 
 `copy` supports these keys: `title`, `heading`, `description`, `email`, `emailPlaceholder`, `password`, `passwordPlaceholder`, `remember`, `forgot`, `submit`, `separator`, `registerHint`, `register`, `verifyHeading`, `verifyDescription`, `code`, `verify`, `resend`, `resendCountdown`, `changeEmail`, `errorTitle`, `invalidEmail`, `invalidPassword`, `invalidCode`, `showPassword`, `hidePassword`, `back`. Unspecified keys keep the generic English defaults. Icons and content remain caller-owned.
 

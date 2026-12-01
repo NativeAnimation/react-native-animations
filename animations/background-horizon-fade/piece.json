@@ -1,0 +1,64 @@
+{
+  "id": "background-horizon-fade",
+  "title": "Horizon Fade Background",
+  "component": "HorizonFadeBackground",
+  "kind": "background",
+  "family": "base",
+  "license": "MIT",
+  "files": ["HorizonFadeBackground.tsx", "index.ts", "LICENSE", "README.md"],
+  "registryDependencies": ["base-background", "base-theme"],
+  "platforms": {
+    "ios": "unverified",
+    "android": "unverified",
+    "web": "unverified"
+  },
+  "tags": [
+    "family-base",
+    "background",
+    "screen-onboarding",
+    "style-horizon",
+    "animated"
+  ],
+  "expoSdk": 58,
+  "dependencies": {},
+  "background": {
+    "schemaVersion": 1,
+    "screens": {
+      "primary": "onboarding",
+      "secondary": ["sign-in", "paywall"]
+    },
+    "direction": "soft-atmosphere",
+    "tone": ["calm", "warm", "hopeful"],
+    "energy": "low",
+    "contentDensity": "high",
+    "artSlot": {
+      "anchor": "top",
+      "y0": 0.06,
+      "y1": 0.42
+    },
+    "keywords": ["horizon", "sunrise", "dawn", "soft light", "gentle gradient"],
+    "useWhen": [
+      "Wellness, meditation, journaling or finance apps that want a calm, warm welcome.",
+      "Onboarding with a short headline plus several lines of body copy below the middle.",
+      "Minimal motion is preferred but a static screen would feel flat."
+    ],
+    "avoidWhen": [
+      "The design needs a luminous object in the center of the screen (use Halo Spotlight).",
+      "The brief asks for energy, rhythm or a bold first impression."
+    ],
+    "pairsWith": [
+      "background-soft-mesh",
+      "background-glass-blobs",
+      "background-paper-dots"
+    ],
+    "blockFit": {
+      "base-onboarding-block": {
+        "status": "fits",
+        "conditions": [
+          "Pass it as the block's `background` prop; the header and all text sit on the opaque sheet below `sheetTop`.",
+          "Use `sheetTop=0.47` to reveal the artwork above the recipe's calm zone (starts at y = 0.47); short containers automatically move the sheet up to 0.2."
+        ]
+      }
+    }
+  }
+}
