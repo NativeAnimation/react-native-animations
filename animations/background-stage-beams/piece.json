@@ -1,0 +1,65 @@
+{
+  "id": "background-stage-beams",
+  "title": "Stage Beams Background",
+  "component": "StageBeamsBackground",
+  "kind": "background",
+  "family": "base",
+  "license": "MIT",
+  "files": ["StageBeamsBackground.tsx", "index.ts", "LICENSE", "README.md"],
+  "registryDependencies": ["base-background", "base-theme"],
+  "platforms": {
+    "ios": "unverified",
+    "android": "unverified",
+    "web": "unverified"
+  },
+  "tags": [
+    "family-base",
+    "background",
+    "screen-paywall",
+    "style-expressive-light",
+    "animated"
+  ],
+  "expoSdk": 58,
+  "dependencies": {},
+  "background": {
+    "schemaVersion": 1,
+    "screens": { "primary": "paywall", "secondary": ["onboarding", "splash"] },
+    "direction": "expressive-light",
+    "tone": ["dramatic", "electric", "celebratory"],
+    "energy": "high",
+    "contentDensity": "medium",
+    "artSlot": { "anchor": "top", "y0": 0.08, "y1": 0.48 },
+    "keywords": [
+      "stage lights",
+      "spotlight beams",
+      "gaming",
+      "events",
+      "entertainment",
+      "hero object"
+    ],
+    "useWhen": [
+      "A gaming, entertainment, or event paywall needs a dramatic hero moment.",
+      "One object or short headline sits in the upper half, with plans and CTA on an opaque lower sheet.",
+      "Slow light movement can add energy without drawing attention away from pricing."
+    ],
+    "avoidWhen": [
+      "A quiet finance, productivity, or wellness screen needs low visual energy.",
+      "The screen has detailed copy across the upper half or no opaque plan surface.",
+      "A monochrome brand cannot use hue-shifted accent light."
+    ],
+    "pairsWith": [
+      "background-conic-burst",
+      "background-sunburst",
+      "background-prism-rays"
+    ],
+    "blockFit": {
+      "base-plans-block": {
+        "status": "fits",
+        "conditions": [
+          "Pass it as the block's `background`; plan details and actions sit on the opaque sheet below `sheetTop`.",
+          "Use `sheetTop=0.55` to reveal the crossed light fans above the bottom calm zone, which starts at y = 0.5."
+        ]
+      }
+    }
+  }
+}

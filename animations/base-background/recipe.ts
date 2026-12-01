@@ -41,6 +41,8 @@ export type DotsLayer = {
   spacing: number;
   /** Dot radius in points. */
   radius: number;
+  /** Optional radial focus that brightens dots near a screen position. */
+  focus?: { x: number; y: number; radius: number };
   opacity: { light: number; dark: number };
 };
 
@@ -59,6 +61,10 @@ export type RingsLayer = {
   lineWidth: number;
   /** Optional visible arc length in degrees; omitted means a full circle. */
   arcSweep?: number;
+  /** Fade ring strokes inside the content-safe calm zone. */
+  fadeInCalmZone?: boolean;
+  /** Radial clear radius in screen-height fractions around the ring center. */
+  calmRadius?: number;
   opacity: { light: number; dark: number };
 };
 
@@ -82,7 +88,7 @@ export type WavesLayer = {
   thickness: number;
   /** Horizontal wave frequency across the screen. */
   frequency: number;
-  /** Number of ribbons, clamped to 2–4. */
+  /** Number of ribbons, clamped to 1–4. */
   count: number;
   /** Gap between ribbon centers as a fraction of screen height. */
   gap: number;
@@ -109,6 +115,8 @@ export type RaysLayer = {
   reach: number;
   /** Beam half-width in radians. */
   width: number;
+  /** Static beam-fan direction in radians; omitted keeps the upward default. */
+  angle?: number;
   /** Theme accent or a hue-shifted version of it. */
   color: AccentRole;
   /** Hue rotation in degrees, used only with `accent-shift`. */
@@ -120,6 +128,88 @@ export type RaysLayer = {
   opacity: { light: number; dark: number };
 };
 
+/** Fine topographic isolines drawn only inside a vertical screen band. */
+export type ContoursLayer = {
+  type: 'contours';
+  /** Top and bottom of the contour field in screen fractions. */
+  y0: number;
+  y1: number;
+  /** Approximate terrain feature size in points. */
+  scale: number;
+  /** Number of isolines across the noise field, clamped to 4–14. */
+  levels: number;
+  /** Isoline width in points. */
+  lineWidth: number;
+  color: AccentRole;
+  hueShift?: number;
+  /** Very slow field translation per animation cycle. */
+  drift?: number;
+  opacity: { light: number; dark: number };
+};
+
+/** A feathered angular light sweep around a focal point. */
+export type ConicLayer = {
+  type: 'conic';
+  x: number;
+  y: number;
+  /** Angular aperture in radians; 2π creates a full sweep. */
+  sweep: number;
+  /** Angular feather in radians. */
+  softness: number;
+  /** Radial reach as a fraction of screen height. */
+  reach: number;
+  /** Rotation in radians per animation cycle. */
+  rotation?: number;
+  /** Number of angular lobes for a full sweep; omitted keeps the original profile. */
+  spokes?: number;
+  /** Static angular offset in radians for a full sweep. */
+  angle?: number;
+  /** Radial calm radius in screen-height fractions around the conic origin. */
+  calmRadius?: number;
+  color: AccentRole;
+  hueShift?: number;
+  opacity: { light: number; dark: number };
+};
+
+/** Soft parallel accent bands contained in a feathered radial region. */
+export type StripesLayer = {
+  type: 'stripes';
+  /** Angle of the stripe normal in radians. */
+  angle: number;
+  /** Distance between stripe centers in points. */
+  spacing: number;
+  /** Stripe width in points. */
+  width: number;
+  /** Edge feather in points. */
+  softness: number;
+  /** Radial region center in screen fractions. */
+  x: number;
+  y: number;
+  /** Radial region radius as a fraction of screen height. */
+  radius: number;
+  color: AccentRole;
+  hueShift?: number;
+  /** Translation along the stripe normal per animation cycle, in points. */
+  drift?: number;
+  opacity: { light: number; dark: number };
+};
+
+/** Deterministic, hash-positioned stars inside a vertical screen band. */
+export type StarsLayer = {
+  type: 'stars';
+  /** Approximate stars per 100×100 point area. */
+  density: number;
+  minRadius: number;
+  maxRadius: number;
+  /** Slow per-star twinkle amplitude from 0 to 1. */
+  twinkle: number;
+  y0: number;
+  y1: number;
+  color: AccentRole;
+  hueShift?: number;
+  opacity: { light: number; dark: number };
+};
+
 export type BackgroundLayer =
   | GlowLayer
   | GridLayer
@@ -127,7 +217,11 @@ export type BackgroundLayer =
   | RingsLayer
   | GrainLayer
   | WavesLayer
-  | RaysLayer;
+  | RaysLayer
+  | ContoursLayer
+  | ConicLayer
+  | StripesLayer
+  | StarsLayer;
 
 /** Serializable visual instructions. Recipes contain JSON data only. */
 export type BackgroundRecipe = {
@@ -240,7 +334,11 @@ export function resolveRecipe(
       const hasAccent =
         layer.type === 'glow' ||
         layer.type === 'waves' ||
-        layer.type === 'rays';
+        layer.type === 'rays' ||
+        layer.type === 'contours' ||
+        layer.type === 'conic' ||
+        layer.type === 'stripes' ||
+        layer.type === 'stars';
       const color = hasAccent
         ? layer.color === 'accent-shift'
           ? rotateHue(accentColor, layer.hueShift ?? 0)

@@ -1,0 +1,54 @@
+{
+  "id": "background-dot-matrix",
+  "title": "Dot Matrix Background",
+  "component": "DotMatrixBackground",
+  "kind": "background",
+  "family": "base",
+  "license": "MIT",
+  "files": ["DotMatrixBackground.tsx", "index.ts", "LICENSE", "README.md"],
+  "registryDependencies": ["base-background", "base-theme"],
+  "platforms": {
+    "ios": "unverified",
+    "android": "unverified",
+    "web": "unverified"
+  },
+  "tags": [
+    "family-base",
+    "background",
+    "screen-empty-state",
+    "style-precise-geometry"
+  ],
+  "expoSdk": 58,
+  "dependencies": {},
+  "background": {
+    "schemaVersion": 1,
+    "screens": { "primary": "empty-state", "secondary": ["splash"] },
+    "direction": "precise-geometry",
+    "tone": ["technical", "clear", "orderly"],
+    "energy": "low",
+    "contentDensity": "low",
+    "artSlot": { "anchor": "center", "y0": 0.26, "y1": 0.7, "centerY": 0.5 },
+    "keywords": [
+      "dot matrix",
+      "developer tools",
+      "analytics empty state",
+      "no data",
+      "dashboard"
+    ],
+    "useWhen": [
+      "A developer tool or analytics dashboard needs a polished no-data screen.",
+      "A small illustration, empty chart, or database icon sits behind a short centered message.",
+      "The screen should feel technical and precise without moving while users wait."
+    ],
+    "avoidWhen": [
+      "The empty state uses long copy or a button pinned to the bottom without its own surface.",
+      "A sparse, soft paper texture or a colorful hero illustration is the main direction."
+    ],
+    "pairsWith": [
+      "background-quiet-grid",
+      "background-soft-grid",
+      "background-pulse-rings"
+    ],
+    "blockFit": {}
+  }
+}

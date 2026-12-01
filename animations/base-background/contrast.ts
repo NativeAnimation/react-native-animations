@@ -95,6 +95,30 @@ function smoothstep(edge0: number, edge1: number, value: number) {
   return amount * amount * (3 - 2 * amount);
 }
 
+function fract(value: number) {
+  return value - Math.floor(value);
+}
+
+function hashField(x: number, y: number) {
+  return fract(Math.sin(x * 127.1 + y * 311.7) * 43758.5453);
+}
+
+function smoothNoise(x: number, y: number) {
+  const cellX = Math.floor(x);
+  const cellY = Math.floor(y);
+  const fractionX = fract(x);
+  const fractionY = fract(y);
+  const blendX = fractionX * fractionX * (3 - 2 * fractionX);
+  const blendY = fractionY * fractionY * (3 - 2 * fractionY);
+  const lower =
+    hashField(cellX, cellY) * (1 - blendX) +
+    hashField(cellX + 1, cellY) * blendX;
+  const upper =
+    hashField(cellX, cellY + 1) * (1 - blendX) +
+    hashField(cellX + 1, cellY + 1) * blendX;
+  return lower * (1 - blendY) + upper * blendY;
+}
+
 /** Evaluate the shader's six-Gaussian glow model across the calm-zone bounds. */
 export function calmZoneWorstColor(
   foreground: string,
@@ -169,7 +193,7 @@ export function calmZoneWorstColor(
               ),
             ),
           );
-          const phase = waveIndex === 0 ? 0 : 1.2;
+          const phase = waveIndex * 1.2;
           const driftedX =
             x + 1.57 * (layer.drift ?? recipe.motion?.drift ?? 0);
           const waveY =
@@ -177,7 +201,7 @@ export function calmZoneWorstColor(
             Math.sin(driftedX * layer.frequency * Math.PI * 2 + phase) *
               layer.amplitude;
           let ribbonSum = 0;
-          const count = Math.max(2, Math.min(4, Math.round(layer.count)));
+          const count = Math.max(1, Math.min(4, Math.round(layer.count)));
           for (let index = 0; index < 4; index++) {
             const enabled = 1 - (index >= count ? 1 : 0);
             const offset = (index - (count - 1) * 0.5) * layer.gap;
@@ -229,7 +253,10 @@ export function calmZoneWorstColor(
             const enabled = 1 - (index >= count ? 1 : 0);
             const placement = index / Math.max(count - 1, 1) - 0.5;
             const beamAngle =
-              placement * layer.spread + 1.57 * (layer.rotation ?? 0) + phase;
+              placement * layer.spread +
+              (layer.angle ?? 0) +
+              1.57 * (layer.rotation ?? 0) +
+              phase;
             const angleDelta = Math.abs(
               Math.atan2(
                 Math.sin(angle - beamAngle),
@@ -256,6 +283,203 @@ export function calmZoneWorstColor(
             sum[2] + color[2] * weight,
           ];
           rayIndex++;
+        } else if (layer.type === 'contours') {
+          const color = linearRGB(
+            linearHex(
+              shiftedAccent(
+                accent,
+                layer.color === 'accent-shift' ? (layer.hueShift ?? 0) : 0,
+              ),
+            ),
+          );
+          const safeEdge =
+            smoothstep(0, 0.055, y) * (1 - smoothstep(0.945, 1, y));
+          const verticalBand =
+            smoothstep(layer.y0 - 0.035, layer.y0, y) *
+            (1 - smoothstep(layer.y1, layer.y1 + 0.035, y));
+          const scale = Math.max(layer.scale, 1);
+          const pointX = (x * 390) / scale;
+          const pointY = (y * 844) / scale;
+          const field = smoothNoise(pointX, pointY);
+          const levels = Math.max(4, Math.min(14, layer.levels));
+          const distanceToLine = Math.abs(fract(field * levels + 0.5) - 0.5);
+          const derivativeWidth = Math.max(
+            (Math.abs(smoothNoise(pointX + 1 / scale, pointY) - field) +
+              Math.abs(smoothNoise(pointX, pointY + 1 / scale) - field)) *
+              levels,
+            0.0001,
+          );
+          const halfWidth = Math.max((layer.lineWidth / scale) * 0.5, 0.0001);
+          const line =
+            1 -
+            smoothstep(halfWidth, halfWidth + derivativeWidth, distanceToLine);
+          const weight =
+            line *
+            layer.opacity[scheme] *
+            verticalBand *
+            safeEdge *
+            calmFade(calm) *
+            intensity;
+          sum = [
+            sum[0] + color[0] * weight,
+            sum[1] + color[1] * weight,
+            sum[2] + color[2] * weight,
+          ];
+        } else if (layer.type === 'conic') {
+          const color = linearRGB(
+            linearHex(
+              shiftedAccent(
+                accent,
+                layer.color === 'accent-shift' ? (layer.hueShift ?? 0) : 0,
+              ),
+            ),
+          );
+          const dx = (x - layer.x) * (390 / 844);
+          const dy = y - layer.y;
+          const distance = Math.sqrt(dx * dx + dy * dy);
+          const angle = Math.atan2(dx, -dy);
+          const sweep = Math.max(0, Math.min(2 * Math.PI, layer.sweep));
+          const angleDelta = Math.abs(
+            Math.atan2(Math.sin(angle), Math.cos(angle)),
+          );
+          const angular =
+            sweep >= 2 * Math.PI - 0.0002
+              ? layer.spokes !== undefined
+                ? 0.5 +
+                  0.5 * Math.cos((angle - (layer.angle ?? 0)) * layer.spokes)
+                : 0.78 + 0.22 * Math.cos(angle)
+              : 1 -
+                smoothstep(
+                  Math.max(0, sweep * 0.5 - layer.softness),
+                  sweep * 0.5,
+                  angleDelta,
+                );
+          const radial =
+            1 - smoothstep(layer.reach * 0.36, layer.reach, distance);
+          const safeEdge =
+            smoothstep(0, 0.055, y) * (1 - smoothstep(0.945, 1, y));
+          const calmMask =
+            layer.calmRadius !== undefined && layer.calmRadius > 0
+              ? smoothstep(layer.calmRadius * 0.68, layer.calmRadius, distance)
+              : calmFade(calm);
+          const weight =
+            angular *
+            radial *
+            layer.opacity[scheme] *
+            safeEdge *
+            calmMask *
+            intensity;
+          sum = [
+            sum[0] + color[0] * weight,
+            sum[1] + color[1] * weight,
+            sum[2] + color[2] * weight,
+          ];
+        } else if (layer.type === 'stripes') {
+          const color = linearRGB(
+            linearHex(
+              shiftedAccent(
+                accent,
+                layer.color === 'accent-shift' ? (layer.hueShift ?? 0) : 0,
+              ),
+            ),
+          );
+          const px = x * 390;
+          const py = y * 844;
+          const coordinate =
+            px * Math.cos(layer.angle) + py * Math.sin(layer.angle);
+          const spacing = Math.max(layer.spacing, 1);
+          const stripeDistance = Math.abs(
+            ((((coordinate + spacing * 0.5) % spacing) + spacing) % spacing) -
+              spacing * 0.5,
+          );
+          const stripe =
+            1 -
+            smoothstep(
+              layer.width * 0.5,
+              layer.width * 0.5 + Math.max(layer.softness, 0.01),
+              stripeDistance,
+            );
+          const dx = (x - layer.x) * (390 / 844);
+          const dy = y - layer.y;
+          const distance = Math.sqrt(dx * dx + dy * dy);
+          const feather = Math.max(layer.radius * 0.22, 0.025);
+          const region =
+            1 -
+            smoothstep(
+              Math.max(0, layer.radius - feather),
+              layer.radius + feather,
+              distance,
+            );
+          const weight =
+            stripe * region * layer.opacity[scheme] * safeEdge * intensity;
+          sum = [
+            sum[0] + color[0] * weight,
+            sum[1] + color[1] * weight,
+            sum[2] + color[2] * weight,
+          ];
+        } else if (layer.type === 'stars') {
+          const accentColor = linearRGB(
+            linearHex(
+              shiftedAccent(
+                accent,
+                layer.color === 'accent-shift' ? (layer.hueShift ?? 0) : 0,
+              ),
+            ),
+          );
+          const starColor =
+            scheme === 'dark'
+              ? accentColor.map((channel) => channel * 0.52 + 0.48)
+              : accentColor.map((channel) => channel * 0.58);
+          const densityScale = scheme === 'dark' ? 1 : 0.58;
+          const cellSize =
+            100 / Math.sqrt(Math.max(layer.density * densityScale, 0.01));
+          const px = x * 390;
+          const py = y * 844;
+          const cellX = Math.floor(px / cellSize);
+          const cellY = Math.floor(py / cellSize);
+          let starAmount = 0;
+          for (let starRow = -1; starRow <= 1; starRow++) {
+            for (let starColumn = -1; starColumn <= 1; starColumn++) {
+              const candidateX = cellX + starColumn;
+              const candidateY = cellY + starRow;
+              const seed = hashField(candidateX, candidateY);
+              const keep = scheme === 'dark' ? 1 : seed >= 0.42 ? 1 : 0;
+              const offsetX = hashField(candidateX + 19.19, candidateY + 3.17);
+              const offsetY = hashField(candidateX + 7.13, candidateY + 31.71);
+              const centerX = (candidateX + 0.18 + offsetX * 0.64) * cellSize;
+              const centerY = (candidateY + 0.18 + offsetY * 0.64) * cellSize;
+              const radius =
+                layer.minRadius +
+                (layer.maxRadius - layer.minRadius) *
+                  hashField(candidateX + 47.7, candidateY + 11.3);
+              const starDistance = Math.sqrt(
+                (px - centerX) ** 2 + (py - centerY) ** 2,
+              );
+              const star =
+                1 -
+                smoothstep(
+                  radius * 0.52,
+                  radius + Math.max(0.65, radius * 0.36),
+                  starDistance,
+                );
+              starAmount += star * keep;
+            }
+          }
+          const band =
+            smoothstep(layer.y0 - 0.025, layer.y0, y) *
+            (1 - smoothstep(layer.y1, layer.y1 + 0.025, y));
+          const weight =
+            starAmount *
+            layer.opacity[scheme] *
+            band *
+            safeEdge *
+            calmFade(calm) *
+            intensity;
+          sum = [
+            sum[0] + starColor[0] * weight,
+            sum[1] + starColor[1] * weight,
+            sum[2] + starColor[2] * weight,
+          ];
         }
       }
       const weightSum = sum[0] * 0.2126 + sum[1] * 0.7152 + sum[2] * 0.0722;

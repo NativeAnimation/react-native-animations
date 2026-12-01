@@ -1,0 +1,70 @@
+{
+  "id": "background-topo-lines",
+  "title": "Topo Lines Background",
+  "component": "TopoLinesBackground",
+  "kind": "background",
+  "family": "base",
+  "license": "MIT",
+  "files": ["TopoLinesBackground.tsx", "index.ts", "LICENSE", "README.md"],
+  "registryDependencies": ["base-background", "base-theme"],
+  "platforms": {
+    "ios": "unverified",
+    "android": "unverified",
+    "web": "unverified"
+  },
+  "tags": [
+    "family-base",
+    "background",
+    "screen-onboarding",
+    "style-topographic",
+    "animated"
+  ],
+  "expoSdk": 58,
+  "dependencies": {},
+  "background": {
+    "schemaVersion": 1,
+    "screens": {
+      "primary": "onboarding",
+      "secondary": ["empty-state", "splash"]
+    },
+    "direction": "editorial-texture",
+    "tone": ["outdoorsy", "measured", "exploratory"],
+    "energy": "low",
+    "contentDensity": "medium",
+    "artSlot": { "anchor": "top", "y0": 0.06, "y1": 0.48 },
+    "keywords": [
+      "topographic",
+      "contour lines",
+      "terrain",
+      "trail map",
+      "hiking",
+      "running",
+      "travel",
+      "elevation"
+    ],
+    "useWhen": [
+      "An outdoor, travel, hiking or running welcome screen needs a quiet map-like texture.",
+      "Artwork or a short illustration sits in the upper half, with onboarding copy and its action below y = 0.5.",
+      "The brand wants a subtly moving editorial texture rather than a bright gradient."
+    ],
+    "avoidWhen": [
+      "The screen needs high-energy color or a single bright focal beam.",
+      "Long copy or controls must sit in the upper contour field.",
+      "The brand needs a strictly static background."
+    ],
+    "pairsWith": [
+      "background-terrain-calm",
+      "background-paper-dots",
+      "background-horizon-fade"
+    ],
+    "blockFit": {
+      "base-onboarding-block": {
+        "status": "fits",
+        "conditions": [
+          "Pass it as the block's `background` prop; the onboarding content remains on the opaque sheet.",
+          "Use `sheetTop=0.5` to reveal the contour artwork above the calm-zone start at y = 0.5."
+        ]
+      }
+    }
+  }
+}

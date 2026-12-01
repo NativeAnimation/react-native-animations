@@ -1,0 +1,58 @@
+{
+  "id": "background-sunburst",
+  "title": "Sunburst Background",
+  "component": "SunburstBackground",
+  "kind": "background",
+  "family": "base",
+  "license": "MIT",
+  "files": ["SunburstBackground.tsx", "index.ts", "LICENSE", "README.md"],
+  "registryDependencies": ["base-background", "base-theme"],
+  "platforms": {
+    "ios": "unverified",
+    "android": "unverified",
+    "web": "unverified"
+  },
+  "tags": [
+    "family-base",
+    "background",
+    "screen-splash",
+    "style-conic-light",
+    "animated"
+  ],
+  "expoSdk": 58,
+  "dependencies": {},
+  "background": {
+    "schemaVersion": 1,
+    "screens": { "primary": "splash", "secondary": ["empty-state"] },
+    "direction": "expressive-light",
+    "tone": ["bold", "radiant", "premium"],
+    "energy": "high",
+    "contentDensity": "low",
+    "artSlot": { "anchor": "center", "y0": 0.32, "y1": 0.68, "centerY": 0.5 },
+    "keywords": [
+      "sunburst",
+      "conic light",
+      "brand reveal",
+      "splash screen",
+      "launch",
+      "logo",
+      "radial color"
+    ],
+    "useWhen": [
+      "A splash screen centers a logo or app mark and needs a vivid full-circle light reveal.",
+      "A creative or entertainment brand wants two related hues to turn slowly behind its mark.",
+      "The centered mark and tagline fit inside a short calm zone."
+    ],
+    "avoidWhen": [
+      "The app opens directly into forms, settings or dense content.",
+      "The centered logo needs a completely plain background for legibility.",
+      "The product wants a quiet, static or strictly neutral launch screen."
+    ],
+    "pairsWith": [
+      "background-conic-burst",
+      "background-prism-rays",
+      "background-orbit-rings"
+    ],
+    "blockFit": {}
+  }
+}

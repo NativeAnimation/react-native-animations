@@ -1,0 +1,61 @@
+{
+  "id": "background-terrain-calm",
+  "title": "Terrain Calm Background",
+  "component": "TerrainCalmBackground",
+  "kind": "background",
+  "family": "base",
+  "license": "MIT",
+  "files": ["TerrainCalmBackground.tsx", "index.ts", "LICENSE", "README.md"],
+  "registryDependencies": ["base-background", "base-theme"],
+  "platforms": {
+    "ios": "unverified",
+    "android": "unverified",
+    "web": "unverified"
+  },
+  "tags": [
+    "family-base",
+    "background",
+    "screen-empty-state",
+    "style-topographic"
+  ],
+  "expoSdk": 58,
+  "dependencies": {},
+  "background": {
+    "schemaVersion": 1,
+    "screens": {
+      "primary": "empty-state",
+      "secondary": ["onboarding", "splash"]
+    },
+    "direction": "editorial-texture",
+    "tone": ["calm", "natural", "thoughtful"],
+    "energy": "low",
+    "contentDensity": "medium",
+    "artSlot": { "anchor": "center", "y0": 0.16, "y1": 0.84, "centerY": 0.5 },
+    "keywords": [
+      "terrain",
+      "topographic lines",
+      "map",
+      "no results",
+      "notes",
+      "journal",
+      "quiet",
+      "empty state"
+    ],
+    "useWhen": [
+      "A notes, journal or map app needs a static empty state with a soft terrain hint.",
+      "The empty-state illustration and message are centered, with a low-contrast texture around them.",
+      "The screen should feel calm and editorial rather than blank."
+    ],
+    "avoidWhen": [
+      "A dense list or long explanation needs a completely plain surface.",
+      "The product wants bright color, motion or a strong focal light.",
+      "Text and controls need to sit at the screen edges."
+    ],
+    "pairsWith": [
+      "background-topo-lines",
+      "background-paper-dots",
+      "background-soft-grid"
+    ],
+    "blockFit": {}
+  }
+}

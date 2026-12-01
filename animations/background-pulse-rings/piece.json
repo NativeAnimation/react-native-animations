@@ -1,0 +1,55 @@
+{
+  "id": "background-pulse-rings",
+  "title": "Pulse Rings Background",
+  "component": "PulseRingsBackground",
+  "kind": "background",
+  "family": "base",
+  "license": "MIT",
+  "files": ["PulseRingsBackground.tsx", "index.ts", "LICENSE", "README.md"],
+  "registryDependencies": ["base-background", "base-theme"],
+  "platforms": {
+    "ios": "unverified",
+    "android": "unverified",
+    "web": "unverified"
+  },
+  "tags": [
+    "family-base",
+    "background",
+    "screen-splash",
+    "style-precise-geometry",
+    "animated"
+  ],
+  "expoSdk": 58,
+  "dependencies": {},
+  "background": {
+    "schemaVersion": 1,
+    "screens": { "primary": "splash", "secondary": ["empty-state"] },
+    "direction": "precise-geometry",
+    "tone": ["rhythmic", "focused", "reassuring"],
+    "energy": "medium",
+    "contentDensity": "low",
+    "artSlot": { "anchor": "center", "y0": 0.25, "y1": 0.75, "centerY": 0.5 },
+    "keywords": [
+      "pulse rings",
+      "fitness splash",
+      "health app",
+      "heartbeat",
+      "breathing"
+    ],
+    "useWhen": [
+      "A health or fitness app needs a short, centered launch or session-start screen.",
+      "A logo or one short line can sit inside the ring field's central calm zone.",
+      "Slow, restrained motion should suggest a steady pulse or breathing rhythm."
+    ],
+    "avoidWhen": [
+      "Users need to read several lines or interact with controls over the full-screen pattern.",
+      "The brand needs a static background or an off-center focal object."
+    ],
+    "pairsWith": [
+      "background-orbit-rings",
+      "background-dot-matrix",
+      "background-quiet-grid"
+    ],
+    "blockFit": {}
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "id": "background-twin-halos",
+  "title": "Twin Halos Background",
+  "component": "TwinHalosBackground",
+  "kind": "background",
+  "family": "base",
+  "license": "MIT",
+  "files": ["TwinHalosBackground.tsx", "index.ts", "LICENSE", "README.md"],
+  "registryDependencies": ["base-background", "base-theme"],
+  "platforms": {
+    "ios": "unverified",
+    "android": "unverified",
+    "web": "unverified"
+  },
+  "tags": [
+    "family-base",
+    "background",
+    "screen-paywall",
+    "style-focal-light",
+    "animated"
+  ],
+  "expoSdk": 58,
+  "dependencies": {},
+  "background": {
+    "schemaVersion": 1,
+    "screens": {
+      "primary": "paywall",
+      "secondary": ["onboarding", "empty-state"]
+    },
+    "direction": "focal-light",
+    "tone": ["balanced", "premium", "confident"],
+    "energy": "medium",
+    "contentDensity": "high",
+    "artSlot": { "anchor": "top", "y0": 0.14, "y1": 0.45 },
+    "keywords": [
+      "two halos",
+      "compare plans",
+      "dual spotlight",
+      "pricing",
+      "paired products"
+    ],
+    "useWhen": [
+      "A paywall compares two plans, memberships, or products side by side.",
+      "Two small hero objects can sit above plan names and pricing.",
+      "The screen needs paired focal lights rather than one centered hero spotlight."
+    ],
+    "avoidWhen": [
+      "The paywall has three or more equally important plans or a long comparison table.",
+      "A single centered object is the only artwork or text must sit in the upper half."
+    ],
+    "pairsWith": [
+      "background-halo-spotlight",
+      "background-corner-glow",
+      "background-soft-mesh"
+    ],
+    "blockFit": {
+      "base-plans-block": {
+        "status": "fits",
+        "conditions": [
+          "Pass it as the block's `background` prop; plan text and controls sit on the opaque sheet.",
+          "Use `sheetTop=0.38` to reveal the artwork above the calm zone, which starts at y = 0.44.",
+          "Place the two plan icons or objects near x = 0.28 and x = 0.72, y = 0.29."
+        ]
+      }
+    }
+  }
+}

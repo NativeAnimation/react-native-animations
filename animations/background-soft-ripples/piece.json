@@ -1,0 +1,59 @@
+{
+  "id": "background-soft-ripples",
+  "title": "Soft Ripples Background",
+  "component": "SoftRipplesBackground",
+  "kind": "background",
+  "family": "base",
+  "license": "MIT",
+  "files": ["SoftRipplesBackground.tsx", "index.ts", "LICENSE", "README.md"],
+  "registryDependencies": ["base-background", "base-theme"],
+  "platforms": {
+    "ios": "unverified",
+    "android": "unverified",
+    "web": "unverified"
+  },
+  "tags": [
+    "family-base",
+    "background",
+    "screen-empty-state",
+    "style-soft-atmosphere"
+  ],
+  "expoSdk": 58,
+  "dependencies": {},
+  "background": {
+    "schemaVersion": 1,
+    "screens": {
+      "primary": "empty-state",
+      "secondary": ["splash", "onboarding"]
+    },
+    "direction": "soft-atmosphere",
+    "tone": ["quiet", "gentle", "reassuring"],
+    "energy": "low",
+    "contentDensity": "low",
+    "artSlot": { "anchor": "center", "y0": 0.21, "y1": 0.79 },
+    "keywords": [
+      "empty inbox",
+      "no notifications",
+      "concentric rings",
+      "ripples",
+      "quiet",
+      "journal"
+    ],
+    "useWhen": [
+      "An empty inbox or notification screen needs a calm centered message.",
+      "A small empty-state illustration and one short action sit around the screen center.",
+      "A static, low-contrast texture suits a screen users may leave open."
+    ],
+    "avoidWhen": [
+      "A long list or bottom-pinned CTA needs a separate opaque card or sheet.",
+      "The interface already contains prominent circular rings or radial charts.",
+      "The empty state should feel energetic, celebratory, or strongly directional."
+    ],
+    "pairsWith": [
+      "background-soft-grid",
+      "background-pulse-rings",
+      "background-terrain-calm"
+    ],
+    "blockFit": {}
+  }
+}

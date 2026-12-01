@@ -1,0 +1,67 @@
+{
+  "id": "background-film-grain",
+  "title": "Film Grain Background",
+  "component": "FilmGrainBackground",
+  "kind": "background",
+  "family": "base",
+  "license": "MIT",
+  "files": ["FilmGrainBackground.tsx", "index.ts", "LICENSE", "README.md"],
+  "registryDependencies": ["base-background", "base-theme"],
+  "platforms": {
+    "ios": "unverified",
+    "android": "unverified",
+    "web": "unverified"
+  },
+  "tags": [
+    "family-base",
+    "background",
+    "screen-onboarding",
+    "style-editorial-texture"
+  ],
+  "expoSdk": 58,
+  "dependencies": {},
+  "background": {
+    "schemaVersion": 1,
+    "screens": {
+      "primary": "onboarding",
+      "secondary": ["sign-in", "empty-state"]
+    },
+    "direction": "editorial-texture",
+    "tone": ["warm", "creative", "tactile"],
+    "energy": "medium",
+    "contentDensity": "medium",
+    "artSlot": { "anchor": "top", "y0": 0.06, "y1": 0.45 },
+    "keywords": [
+      "film grain",
+      "analog photo",
+      "editorial",
+      "photography",
+      "creative app",
+      "texture"
+    ],
+    "useWhen": [
+      "A creative, photography, or editorial onboarding screen needs a warm analog surface.",
+      "Artwork or a welcome title sits above copy and a primary action in the lower half.",
+      "A still texture is preferred over noticeable movement."
+    ],
+    "avoidWhen": [
+      "The screen uses delicate photography that grain would compete with.",
+      "The brand needs a crisp technical grid or a highly polished glossy gradient.",
+      "Text must sit over the upper glow area without a card or sheet."
+    ],
+    "pairsWith": [
+      "background-paper-dots",
+      "background-terrain-calm",
+      "background-topo-lines"
+    ],
+    "blockFit": {
+      "base-onboarding-block": {
+        "status": "fits",
+        "conditions": [
+          "Pass it as the block's `background`; the header and all text sit on the opaque sheet below `sheetTop`.",
+          "Use `sheetTop=0.55` to reveal its glows above the bottom calm zone, which starts at y = 0.48."
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "id": "background-conic-burst",
+  "title": "Conic Burst Background",
+  "component": "ConicBurstBackground",
+  "kind": "background",
+  "family": "base",
+  "license": "MIT",
+  "files": ["ConicBurstBackground.tsx", "index.ts", "LICENSE", "README.md"],
+  "registryDependencies": ["base-background", "base-theme"],
+  "platforms": {
+    "ios": "unverified",
+    "android": "unverified",
+    "web": "unverified"
+  },
+  "tags": [
+    "family-base",
+    "background",
+    "screen-paywall",
+    "style-conic-light",
+    "animated"
+  ],
+  "expoSdk": 58,
+  "dependencies": {},
+  "background": {
+    "schemaVersion": 1,
+    "screens": { "primary": "paywall", "secondary": ["onboarding", "splash"] },
+    "direction": "expressive-light",
+    "tone": ["premium", "dramatic", "creative"],
+    "energy": "high",
+    "contentDensity": "low",
+    "artSlot": { "anchor": "top", "y0": 0.08, "y1": 0.47, "centerY": 0.28 },
+    "keywords": [
+      "conic gradient",
+      "light fan",
+      "burst",
+      "upgrade",
+      "premium",
+      "gaming",
+      "creative app",
+      "hero object"
+    ],
+    "useWhen": [
+      "A paywall has one hero object near y = 0.28 and needs a soft, directional light fan behind it.",
+      "A premium, gaming or creative product wants two accent-related colors with slow motion.",
+      "The title, plans and purchase action sit below the artwork on the calm lower half."
+    ],
+    "avoidWhen": [
+      "The hero artwork already contains strong radial beams or angular gradients.",
+      "The paywall is dense or needs text in the upper half.",
+      "The brand calls for restrained, static or monochrome surfaces."
+    ],
+    "pairsWith": [
+      "background-sunburst",
+      "background-prism-rays",
+      "background-halo-spotlight"
+    ],
+    "blockFit": {
+      "base-plans-block": {
+        "status": "fits",
+        "conditions": [
+          "Pass it as the block's `background` prop so the fan frames the hero above the opaque sheet.",
+          "Use `sheetTop=0.48` to reveal the light fan while keeping the plans and purchase action on the sheet."
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "id": "background-corner-glow",
+  "title": "Corner Glow Background",
+  "component": "CornerGlowBackground",
+  "kind": "background",
+  "family": "base",
+  "license": "MIT",
+  "files": ["CornerGlowBackground.tsx", "index.ts", "LICENSE", "README.md"],
+  "registryDependencies": ["base-background", "base-theme"],
+  "platforms": {
+    "ios": "unverified",
+    "android": "unverified",
+    "web": "unverified"
+  },
+  "tags": [
+    "family-base",
+    "background",
+    "screen-sign-in",
+    "style-soft-atmosphere",
+    "animated"
+  ],
+  "expoSdk": 58,
+  "dependencies": {},
+  "background": {
+    "schemaVersion": 1,
+    "screens": { "primary": "sign-in", "secondary": ["onboarding", "paywall"] },
+    "direction": "soft-atmosphere",
+    "tone": ["calm", "minimal", "professional"],
+    "energy": "low",
+    "contentDensity": "high",
+    "artSlot": { "anchor": "top", "y0": 0, "y1": 0.42 },
+    "keywords": [
+      "corner glow",
+      "minimal sign-in",
+      "SaaS login",
+      "productivity",
+      "account screen"
+    ],
+    "useWhen": [
+      "A productivity or SaaS sign-in screen needs a quiet premium finish.",
+      "The logo or small artwork sits in the upper-left while form fields occupy the lower half.",
+      "The screen should feel warm without a busy pattern or large central spotlight."
+    ],
+    "avoidWhen": [
+      "The headline or form fields sit in the upper-left glow area without an opaque surface.",
+      "The design calls for vivid full-screen color or a prominent centered hero object."
+    ],
+    "pairsWith": [
+      "background-soft-mesh",
+      "background-horizon-fade",
+      "background-twin-halos"
+    ],
+    "blockFit": {
+      "base-sign-in-block": {
+        "status": "fits",
+        "conditions": [
+          "Pass it as the block's `background` prop; the form and all text sit on the opaque sheet.",
+          "Use `sheetTop=0.38` to reveal the corner glow above the recipe's calm zone, which starts at y = 0.42."
+        ]
+      }
+    }
+  }
+}

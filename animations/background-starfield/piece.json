@@ -1,0 +1,58 @@
+{
+  "id": "background-starfield",
+  "title": "Starfield Background",
+  "component": "StarfieldBackground",
+  "kind": "background",
+  "family": "base",
+  "license": "MIT",
+  "files": ["StarfieldBackground.tsx", "index.ts", "LICENSE", "README.md"],
+  "registryDependencies": ["base-background", "base-theme"],
+  "platforms": {
+    "ios": "unverified",
+    "android": "unverified",
+    "web": "unverified"
+  },
+  "tags": [
+    "family-base",
+    "background",
+    "screen-splash",
+    "style-starfield",
+    "animated"
+  ],
+  "expoSdk": 58,
+  "dependencies": {},
+  "background": {
+    "schemaVersion": 1,
+    "screens": { "primary": "splash", "secondary": ["onboarding"] },
+    "direction": "focal-light",
+    "tone": ["dreamy", "quiet", "cosmic"],
+    "energy": "low",
+    "contentDensity": "low",
+    "artSlot": { "anchor": "center", "y0": 0.34, "y1": 0.66 },
+    "keywords": [
+      "stars",
+      "night sky",
+      "space",
+      "astronomy",
+      "meditation",
+      "sleep",
+      "launch screen"
+    ],
+    "useWhen": [
+      "A centered splash mark needs a deep, quiet night-sky setting.",
+      "A meditation, sleep, astronomy or observatory app wants a slow, reassuring first frame.",
+      "The app needs a pale dawn variant in light mode and a luminous night variant in dark mode."
+    ],
+    "avoidWhen": [
+      "The splash screen needs a bright, energetic burst or a detailed illustration.",
+      "The logo is very thin or low contrast and cannot sit on a subtle central glow.",
+      "The screen contains long copy or interactive controls."
+    ],
+    "pairsWith": [
+      "background-orbit-rings",
+      "background-prism-rays",
+      "background-constellation"
+    ],
+    "blockFit": {}
+  }
+}

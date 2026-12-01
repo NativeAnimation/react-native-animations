@@ -1,0 +1,69 @@
+{
+  "id": "background-tidal-lines",
+  "title": "Tidal Lines Background",
+  "component": "TidalLinesBackground",
+  "kind": "background",
+  "family": "base",
+  "license": "MIT",
+  "files": ["TidalLinesBackground.tsx", "index.ts", "LICENSE", "README.md"],
+  "registryDependencies": ["base-background", "base-theme"],
+  "platforms": {
+    "ios": "unverified",
+    "android": "unverified",
+    "web": "unverified"
+  },
+  "tags": [
+    "family-base",
+    "background",
+    "screen-sign-in",
+    "style-waves",
+    "animated"
+  ],
+  "expoSdk": 58,
+  "dependencies": {},
+  "background": {
+    "schemaVersion": 1,
+    "screens": {
+      "primary": "sign-in",
+      "secondary": ["onboarding", "empty-state"]
+    },
+    "direction": "soft-atmosphere",
+    "tone": ["calm", "restful", "fresh"],
+    "energy": "low",
+    "contentDensity": "low",
+    "artSlot": { "anchor": "top", "y0": 0.06, "y1": 0.33 },
+    "keywords": [
+      "water",
+      "waves",
+      "tidal",
+      "wellness",
+      "travel",
+      "calm sign in",
+      "slow movement"
+    ],
+    "useWhen": [
+      "A wellness, travel, or lifestyle sign-in needs a quiet water-inspired cue.",
+      "Three fine accent lines can sit above a compact form without becoming a hero illustration.",
+      "The screen should feel gently alive with very slow motion."
+    ],
+    "avoidWhen": [
+      "The form or headline occupies the upper third of the screen.",
+      "The brand asks for bold surf, storm, or high-energy wave graphics.",
+      "A static, fully texture-free background is required."
+    ],
+    "pairsWith": [
+      "background-horizon-fade",
+      "background-corner-glow",
+      "background-ribbon-waves"
+    ],
+    "blockFit": {
+      "base-sign-in-block": {
+        "status": "fits",
+        "conditions": [
+          "Pass it as the block's `background`; the header and all form content sit on the opaque sheet below `sheetTop`.",
+          "Use `sheetTop=0.55` to reveal the ribbons above the bottom calm zone, which starts at y = 0.5."
+        ]
+      }
+    }
+  }
+}

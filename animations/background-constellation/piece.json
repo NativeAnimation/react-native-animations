@@ -1,0 +1,66 @@
+{
+  "id": "background-constellation",
+  "title": "Constellation Background",
+  "component": "ConstellationBackground",
+  "kind": "background",
+  "family": "base",
+  "license": "MIT",
+  "files": ["ConstellationBackground.tsx", "index.ts", "LICENSE", "README.md"],
+  "registryDependencies": ["base-background", "base-theme"],
+  "platforms": {
+    "ios": "unverified",
+    "android": "unverified",
+    "web": "unverified"
+  },
+  "tags": [
+    "family-base",
+    "background",
+    "screen-onboarding",
+    "style-soft-atmosphere",
+    "animated"
+  ],
+  "expoSdk": 58,
+  "dependencies": {},
+  "background": {
+    "schemaVersion": 1,
+    "screens": { "primary": "onboarding", "secondary": ["splash"] },
+    "direction": "soft-atmosphere",
+    "tone": ["gentle", "welcoming", "nighttime"],
+    "energy": "low",
+    "contentDensity": "medium",
+    "artSlot": { "anchor": "top", "y0": 0.06, "y1": 0.44 },
+    "keywords": [
+      "constellation",
+      "sparse stars",
+      "night sky",
+      "wellness",
+      "sleep",
+      "welcome",
+      "onboarding"
+    ],
+    "useWhen": [
+      "A welcome screen for a sleep, wellness or mindfulness app needs a quiet nighttime mood.",
+      "Sparse points of light should sit above a soft accent gradient, with a headline and action below.",
+      "The design wants a gentle sky without a central spotlight or visible constellation lines."
+    ],
+    "avoidWhen": [
+      "The screen needs a dramatic focal glow or bright brand reveal.",
+      "Important text or a busy illustration must sit in the upper half.",
+      "The app's visual identity is corporate, sharply geometric or daytime only."
+    ],
+    "pairsWith": [
+      "background-starfield",
+      "background-horizon-fade",
+      "background-night-mesh"
+    ],
+    "blockFit": {
+      "base-onboarding-block": {
+        "status": "fits",
+        "conditions": [
+          "Pass it as the block's `background`; the heading, copy and action sit on the opaque sheet below `sheetTop`.",
+          "Use `sheetTop=0.53` to reveal the upper sky above the calm-zone start at y=0.5."
+        ]
+      }
+    }
+  }
+}

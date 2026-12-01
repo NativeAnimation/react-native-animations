@@ -1,0 +1,66 @@
+{
+  "id": "background-bias-stripes",
+  "title": "Bias Stripes Background",
+  "component": "BiasStripesBackground",
+  "kind": "background",
+  "family": "base",
+  "license": "MIT",
+  "files": ["BiasStripesBackground.tsx", "index.ts", "LICENSE", "README.md"],
+  "registryDependencies": ["base-background", "base-theme"],
+  "platforms": {
+    "ios": "unverified",
+    "android": "unverified",
+    "web": "unverified"
+  },
+  "tags": [
+    "family-base",
+    "background",
+    "screen-paywall",
+    "style-expressive-light",
+    "animated"
+  ],
+  "expoSdk": 58,
+  "dependencies": {},
+  "background": {
+    "schemaVersion": 1,
+    "screens": { "primary": "paywall", "secondary": ["onboarding"] },
+    "direction": "expressive-light",
+    "tone": ["bold", "rhythmic", "fashion-forward"],
+    "energy": "high",
+    "contentDensity": "medium",
+    "artSlot": { "anchor": "top", "y0": 0.04, "y1": 0.46 },
+    "keywords": [
+      "diagonal bands",
+      "bias cut",
+      "fashion",
+      "retail",
+      "music",
+      "campaign",
+      "upgrade"
+    ],
+    "useWhen": [
+      "A retail, fashion or music paywall needs a bold directional accent behind a short hero message.",
+      "A product image or campaign mark can sit in the upper half, above the lower plan and purchase content.",
+      "Slowly drifting, broad bands should make the upgrade feel active without moving the layout."
+    ],
+    "avoidWhen": [
+      "A long list of plans or legal copy needs an entirely quiet background.",
+      "The design asks for fine technical geometry or a soft organic atmosphere.",
+      "The hero artwork already contains strong diagonal stripes."
+    ],
+    "pairsWith": [
+      "background-ribbon-waves",
+      "background-sunburst",
+      "background-aurora-veil"
+    ],
+    "blockFit": {
+      "base-plans-block": {
+        "status": "fits",
+        "conditions": [
+          "Pass it as the block's `background`; plans, body copy and actions stay on the opaque sheet below `sheetTop`.",
+          "Use `sheetTop=0.52` to show the upper bands above the calm-zone start at y=0.51."
+        ]
+      }
+    }
+  }
+}
