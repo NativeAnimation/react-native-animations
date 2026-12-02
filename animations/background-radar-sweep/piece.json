@@ -1,0 +1,74 @@
+{
+  "id": "background-radar-sweep",
+  "title": "Radar Sweep Background",
+  "component": "RadarSweepBackground",
+  "kind": "background",
+  "family": "base",
+  "license": "MIT",
+  "files": ["RadarSweepBackground.tsx", "index.ts", "LICENSE", "README.md"],
+  "registryDependencies": ["base-background", "base-theme"],
+  "platforms": {
+    "ios": "unverified",
+    "android": "unverified",
+    "web": "unverified"
+  },
+  "tags": [
+    "family-base",
+    "background",
+    "screen-paywall",
+    "style-radar",
+    "animated"
+  ],
+  "expoSdk": 58,
+  "dependencies": {},
+  "background": {
+    "schemaVersion": 1,
+    "screens": {
+      "primary": "paywall",
+      "secondary": ["onboarding"]
+    },
+    "direction": "precise-geometry",
+    "tone": ["technical", "focused", "premium"],
+    "energy": "low",
+    "contentDensity": "medium",
+    "artSlot": {
+      "anchor": "top",
+      "y0": 0.06,
+      "y1": 0.43
+    },
+    "keywords": [
+      "radar",
+      "radar sweep",
+      "concentric rings",
+      "security",
+      "finance",
+      "analytics",
+      "monitoring",
+      "technical paywall"
+    ],
+    "useWhen": [
+      "Premium paywalls for security, finance, analytics or monitoring products.",
+      "A compact hero object sits at the upper center, with plan details and a call to action from y = 0.5 down.",
+      "A restrained rotating sweep is wanted instead of a full-circle burst or centered splash composition."
+    ],
+    "avoidWhen": [
+      "A static screen requirement or a rapidly changing, attention-grabbing hero.",
+      "Copy or controls placed in the upper radar field."
+    ],
+    "pairsWith": [
+      "background-blueprint",
+      "background-quiet-grid",
+      "background-dot-matrix",
+      "background-orbit-rings"
+    ],
+    "blockFit": {
+      "base-plans-block": {
+        "status": "fits",
+        "conditions": [
+          "Pass it as the block's `background` prop; all copy and controls remain on the opaque sheet below `sheetTop`.",
+          "Use `sheetTop=0.5` to reveal the upper artwork above the calm-zone start at y = 0.5."
+        ]
+      }
+    }
+  }
+}

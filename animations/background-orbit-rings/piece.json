@@ -54,7 +54,9 @@
     "pairsWith": [
       "background-quiet-grid",
       "background-soft-grid",
-      "background-halo-spotlight"
+      "background-halo-spotlight",
+      "background-blueprint",
+      "background-radar-sweep"
     ],
     "blockFit": {}
   }

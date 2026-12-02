@@ -46,7 +46,11 @@
       "Text placed freely over the colorful top half.",
       "The brief asks for an immersive, dramatic or dark-first look (use Night Mesh)."
     ],
-    "pairsWith": ["background-horizon-fade", "background-glass-blobs"],
+    "pairsWith": [
+      "background-horizon-fade",
+      "background-glass-blobs",
+      "background-mist-bloom"
+    ],
     "blockFit": {
       "base-plans-block": {
         "status": "fits",

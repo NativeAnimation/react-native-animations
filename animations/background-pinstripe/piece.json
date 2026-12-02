@@ -50,7 +50,9 @@
     "pairsWith": [
       "background-quiet-grid",
       "background-soft-grid",
-      "background-orbit-rings"
+      "background-orbit-rings",
+      "background-blueprint",
+      "background-radar-sweep"
     ],
     "blockFit": {
       "base-sign-in-block": {

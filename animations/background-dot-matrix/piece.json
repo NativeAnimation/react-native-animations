@@ -47,7 +47,9 @@
     "pairsWith": [
       "background-quiet-grid",
       "background-soft-grid",
-      "background-pulse-rings"
+      "background-pulse-rings",
+      "background-blueprint",
+      "background-radar-sweep"
     ],
     "blockFit": {}
   }

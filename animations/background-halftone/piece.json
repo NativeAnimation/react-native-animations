@@ -1,0 +1,70 @@
+{
+  "id": "background-halftone",
+  "title": "Halftone Background",
+  "component": "HalftoneBackground",
+  "kind": "background",
+  "family": "base",
+  "license": "MIT",
+  "files": ["HalftoneBackground.tsx", "index.ts", "LICENSE", "README.md"],
+  "registryDependencies": ["base-background", "base-theme"],
+  "platforms": {
+    "ios": "unverified",
+    "android": "unverified",
+    "web": "unverified"
+  },
+  "tags": ["family-base", "background", "screen-paywall", "style-halftone"],
+  "expoSdk": 58,
+  "dependencies": {},
+  "background": {
+    "schemaVersion": 1,
+    "screens": {
+      "primary": "paywall",
+      "secondary": ["onboarding"]
+    },
+    "direction": "editorial-texture",
+    "tone": ["editorial", "warm", "tactile"],
+    "energy": "low",
+    "contentDensity": "high",
+    "artSlot": {
+      "anchor": "top",
+      "y0": 0.06,
+      "y1": 0.43
+    },
+    "keywords": [
+      "halftone",
+      "print dots",
+      "paper grain",
+      "editorial",
+      "magazine",
+      "reading",
+      "newsletter",
+      "recipe",
+      "photography",
+      "subscription"
+    ],
+    "useWhen": [
+      "Editorial paywalls for reading, newsletters, recipes, magazines or photography products.",
+      "A small hero or cover image sits near the upper-right, with plans and the main action below y = 0.5.",
+      "The screen should feel tactile and still, with a warm accent glow."
+    ],
+    "avoidWhen": [
+      "Dense copy over the upper-right focal glow.",
+      "Minimal technical brands or screens that need a smooth, untextured surface."
+    ],
+    "pairsWith": [
+      "background-paper-dots",
+      "background-film-grain",
+      "background-topo-lines",
+      "background-terrain-calm"
+    ],
+    "blockFit": {
+      "base-plans-block": {
+        "status": "fits",
+        "conditions": [
+          "Pass it as the block's `background` prop; all copy and controls remain on the opaque sheet below `sheetTop`.",
+          "Use `sheetTop=0.5` to reveal the upper artwork above the calm-zone start at y = 0.5."
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "background-vivid-wash",
+  "title": "Vivid Wash Background",
+  "component": "VividWashBackground",
+  "kind": "background",
+  "family": "base",
+  "license": "MIT",
+  "files": ["VividWashBackground.tsx", "index.ts", "LICENSE", "README.md"],
+  "registryDependencies": ["base-background", "base-theme"],
+  "platforms": {
+    "ios": "unverified",
+    "android": "unverified",
+    "web": "unverified"
+  },
+  "tags": [
+    "family-base",
+    "background",
+    "screen-empty-state",
+    "style-expressive-light"
+  ],
+  "expoSdk": 58,
+  "dependencies": {},
+  "background": {
+    "schemaVersion": 1,
+    "screens": {
+      "primary": "empty-state",
+      "secondary": ["splash", "onboarding"]
+    },
+    "direction": "expressive-light",
+    "tone": ["vivid", "creative", "optimistic"],
+    "energy": "high",
+    "contentDensity": "low",
+    "artSlot": { "anchor": "center", "y0": 0.25, "y1": 0.75, "centerY": 0.5 },
+    "keywords": [
+      "color wash",
+      "vivid gradient",
+      "creative app",
+      "music",
+      "social",
+      "empty state",
+      "nothing here yet",
+      "get started"
+    ],
+    "useWhen": [
+      "A creative, music, or social app needs an energetic first empty state.",
+      "A centered icon, headline, and up to two short lines should sit over a broad diagonal color blend.",
+      "The screen may stay open, so the background should remain still."
+    ],
+    "avoidWhen": [
+      "Long copy or a bottom-pinned CTA sits directly over the background; use an opaque surface for the action.",
+      "The brand needs restrained color, a paper texture, or a quiet professional tone.",
+      "The empty state already has a large saturated illustration that competes with the corner lights."
+    ],
+    "pairsWith": [
+      "background-aurora-veil",
+      "background-night-mesh",
+      "background-sunburst",
+      "background-neon-arcs"
+    ],
+    "blockFit": {}
+  }
+}

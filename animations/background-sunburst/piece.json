@@ -51,7 +51,9 @@
     "pairsWith": [
       "background-conic-burst",
       "background-prism-rays",
-      "background-orbit-rings"
+      "background-orbit-rings",
+      "background-vivid-wash",
+      "background-neon-arcs"
     ],
     "blockFit": {}
   }

@@ -54,7 +54,8 @@
     "pairsWith": [
       "background-topo-lines",
       "background-paper-dots",
-      "background-soft-grid"
+      "background-soft-grid",
+      "background-halftone"
     ],
     "blockFit": {}
   }

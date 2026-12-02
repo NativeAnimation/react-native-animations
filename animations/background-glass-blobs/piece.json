@@ -52,7 +52,11 @@
       "Expecting real frosted glass: these are soft light shapes, not a blur of content behind.",
       "Technical or serious tools (use Quiet Grid)."
     ],
-    "pairsWith": ["background-soft-mesh", "background-horizon-fade"],
+    "pairsWith": [
+      "background-soft-mesh",
+      "background-horizon-fade",
+      "background-mist-bloom"
+    ],
     "blockFit": {
       "base-sign-in-block": {
         "status": "fits",

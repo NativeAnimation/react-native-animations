@@ -50,7 +50,9 @@
     "pairsWith": [
       "background-prism-rays",
       "background-ribbon-waves",
-      "background-night-mesh"
+      "background-night-mesh",
+      "background-vivid-wash",
+      "background-neon-arcs"
     ],
     "blockFit": {
       "base-onboarding-block": {

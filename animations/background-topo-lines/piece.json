@@ -55,7 +55,8 @@
     "pairsWith": [
       "background-terrain-calm",
       "background-paper-dots",
-      "background-horizon-fade"
+      "background-horizon-fade",
+      "background-halftone"
     ],
     "blockFit": {
       "base-onboarding-block": {

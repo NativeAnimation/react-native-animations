@@ -54,7 +54,12 @@
       "Calm, clinical or productivity contexts.",
       "Long text: the calm zone starts lower (y \u2265 0.52)."
     ],
-    "pairsWith": ["background-aurora-veil", "background-prism-rays"],
+    "pairsWith": [
+      "background-aurora-veil",
+      "background-prism-rays",
+      "background-vivid-wash",
+      "background-neon-arcs"
+    ],
     "blockFit": {
       "base-plans-block": {
         "status": "fits",

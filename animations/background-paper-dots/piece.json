@@ -50,7 +50,8 @@
     "pairsWith": [
       "background-soft-grid",
       "background-horizon-fade",
-      "background-quiet-grid"
+      "background-quiet-grid",
+      "background-halftone"
     ],
     "blockFit": {}
   }

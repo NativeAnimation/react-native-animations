@@ -1,0 +1,72 @@
+{
+  "id": "background-neon-arcs",
+  "title": "Neon Arcs Background",
+  "component": "NeonArcsBackground",
+  "kind": "background",
+  "family": "base",
+  "license": "MIT",
+  "files": ["NeonArcsBackground.tsx", "index.ts", "LICENSE", "README.md"],
+  "registryDependencies": ["base-background", "base-theme"],
+  "platforms": {
+    "ios": "unverified",
+    "android": "unverified",
+    "web": "unverified"
+  },
+  "tags": [
+    "family-base",
+    "background",
+    "screen-sign-in",
+    "style-expressive-light",
+    "animated"
+  ],
+  "expoSdk": 58,
+  "dependencies": {},
+  "background": {
+    "schemaVersion": 1,
+    "screens": {
+      "primary": "sign-in",
+      "secondary": ["onboarding", "paywall", "splash"]
+    },
+    "direction": "expressive-light",
+    "tone": ["electric", "rhythmic", "immersive"],
+    "energy": "high",
+    "contentDensity": "medium",
+    "artSlot": { "anchor": "top", "y0": 0, "y1": 0.48 },
+    "keywords": [
+      "neon arcs",
+      "glowing lines",
+      "gaming login",
+      "music app",
+      "event sign-in",
+      "nightlife",
+      "arcade",
+      "sign in"
+    ],
+    "useWhen": [
+      "A gaming, music, event, or nightlife app needs an energetic sign-in screen.",
+      "The form begins below y = 0.48 and should sit in a calm lower region.",
+      "Open arcs cropped by the top edge suit the brand better than a centered hero object."
+    ],
+    "avoidWhen": [
+      "The brand needs quiet, corporate, or monochrome styling.",
+      "A centered form or hero logo occupies the upper half where the arcs live.",
+      "The layout cannot scroll focused fields into view when the keyboard opens."
+    ],
+    "pairsWith": [
+      "background-aurora-veil",
+      "background-night-mesh",
+      "background-vivid-wash",
+      "background-sunburst"
+    ],
+    "blockFit": {
+      "base-sign-in-block": {
+        "status": "fits",
+        "conditions": [
+          "Pass it as the block's `background` prop; the header and all text sit on the opaque sheet below `sheetTop`.",
+          "Use `sheetTop=0.5` to reveal the arcs above the recipe's calm zone (starts at y = 0.48); short containers automatically move the sheet up to 0.2.",
+          "Scroll the sheet to keep the focused field visible when the keyboard opens; the calm zone does not constrain text on the sheet."
+        ]
+      }
+    }
+  }
+}

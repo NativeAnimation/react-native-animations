@@ -1,0 +1,74 @@
+{
+  "id": "background-blueprint",
+  "title": "Blueprint Background",
+  "component": "BlueprintBackground",
+  "kind": "background",
+  "family": "base",
+  "license": "MIT",
+  "files": ["BlueprintBackground.tsx", "index.ts", "LICENSE", "README.md"],
+  "registryDependencies": ["base-background", "base-theme"],
+  "platforms": {
+    "ios": "unverified",
+    "android": "unverified",
+    "web": "unverified"
+  },
+  "tags": [
+    "family-base",
+    "background",
+    "screen-onboarding",
+    "style-blueprint",
+    "animated"
+  ],
+  "expoSdk": 58,
+  "dependencies": {},
+  "background": {
+    "schemaVersion": 1,
+    "screens": {
+      "primary": "onboarding",
+      "secondary": ["paywall"]
+    },
+    "direction": "precise-geometry",
+    "tone": ["technical", "measured", "confident"],
+    "energy": "low",
+    "contentDensity": "medium",
+    "artSlot": {
+      "anchor": "top",
+      "y0": 0.07,
+      "y1": 0.44
+    },
+    "keywords": [
+      "blueprint",
+      "technical grid",
+      "drafting",
+      "engineering",
+      "architecture",
+      "developer tools",
+      "productivity",
+      "measurement arcs"
+    ],
+    "useWhen": [
+      "Onboarding for engineering, architecture, developer-tool or productivity apps.",
+      "A hero illustration sits around y = 0.27, framed by measurement arcs, with copy and the action below y = 0.5.",
+      "A structured technical look is wanted without the movement or full-screen rings of a launch screen."
+    ],
+    "avoidWhen": [
+      "Long copy placed over the upper grid and arcs.",
+      "Organic, editorial or highly expressive brands."
+    ],
+    "pairsWith": [
+      "background-quiet-grid",
+      "background-pinstripe",
+      "background-dot-matrix",
+      "background-orbit-rings"
+    ],
+    "blockFit": {
+      "base-onboarding-block": {
+        "status": "fits",
+        "conditions": [
+          "Pass it as the block's `background` prop; all copy and controls remain on the opaque sheet below `sheetTop`.",
+          "Use `sheetTop=0.5` to reveal the upper artwork above the calm-zone start at y = 0.5."
+        ]
+      }
+    }
+  }
+}

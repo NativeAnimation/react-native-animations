@@ -55,7 +55,9 @@
     "pairsWith": [
       "background-soft-grid",
       "background-orbit-rings",
-      "background-halo-spotlight"
+      "background-halo-spotlight",
+      "background-blueprint",
+      "background-radar-sweep"
     ],
     "blockFit": {
       "base-sign-in-block": {

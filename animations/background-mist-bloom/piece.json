@@ -1,0 +1,63 @@
+{
+  "id": "background-mist-bloom",
+  "title": "Mist Bloom Background",
+  "component": "MistBloomBackground",
+  "kind": "background",
+  "family": "base",
+  "license": "MIT",
+  "files": ["MistBloomBackground.tsx", "index.ts", "LICENSE", "README.md"],
+  "registryDependencies": ["base-background", "base-theme"],
+  "platforms": {
+    "ios": "unverified",
+    "android": "unverified",
+    "web": "unverified"
+  },
+  "tags": [
+    "family-base",
+    "background",
+    "screen-splash",
+    "style-soft-atmosphere",
+    "animated"
+  ],
+  "expoSdk": 58,
+  "dependencies": {},
+  "background": {
+    "schemaVersion": 1,
+    "screens": {
+      "primary": "splash",
+      "secondary": ["empty-state", "onboarding"]
+    },
+    "direction": "soft-atmosphere",
+    "tone": ["calm", "gentle", "restorative"],
+    "energy": "low",
+    "contentDensity": "low",
+    "artSlot": { "anchor": "center", "y0": 0.33, "y1": 0.67, "centerY": 0.5 },
+    "keywords": [
+      "mist glow",
+      "soft bloom",
+      "wellness",
+      "meditation",
+      "calm lifestyle",
+      "splash screen",
+      "logo",
+      "gentle gradient"
+    ],
+    "useWhen": [
+      "A wellness, meditation, or calm lifestyle app needs a soft launch screen.",
+      "A logo and one short line sit centered in a narrow calm zone.",
+      "Slow, barely noticed motion is welcome behind the mark."
+    ],
+    "avoidWhen": [
+      "The logo needs a crisp spotlight edge or a dramatic beam.",
+      "The screen contains long copy, forms, or multiple controls.",
+      "A vivid, high-energy launch moment is the goal."
+    ],
+    "pairsWith": [
+      "background-horizon-fade",
+      "background-soft-mesh",
+      "background-glass-blobs",
+      "background-soft-ripples"
+    ],
+    "blockFit": {}
+  }
+}

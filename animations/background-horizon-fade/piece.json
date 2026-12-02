@@ -49,7 +49,8 @@
     "pairsWith": [
       "background-soft-mesh",
       "background-glass-blobs",
-      "background-paper-dots"
+      "background-paper-dots",
+      "background-mist-bloom"
     ],
     "blockFit": {
       "base-onboarding-block": {
