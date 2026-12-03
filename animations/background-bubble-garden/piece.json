@@ -1,0 +1,71 @@
+{
+  "id": "background-bubble-garden",
+  "title": "Bubble Garden Background",
+  "component": "BubbleGardenBackground",
+  "kind": "background",
+  "family": "base",
+  "license": "MIT",
+  "files": ["BubbleGardenBackground.tsx", "index.ts", "LICENSE", "README.md"],
+  "registryDependencies": ["base-background", "base-theme"],
+  "platforms": {
+    "ios": "unverified",
+    "android": "unverified",
+    "web": "unverified"
+  },
+  "tags": [
+    "family-base",
+    "background",
+    "screen-onboarding",
+    "style-soft-atmosphere",
+    "animated"
+  ],
+  "expoSdk": 58,
+  "dependencies": {},
+  "background": {
+    "schemaVersion": 1,
+    "screens": {
+      "primary": "onboarding",
+      "secondary": ["empty-state", "sign-in"]
+    },
+    "direction": "soft-atmosphere",
+    "tone": ["playful", "friendly", "pastel"],
+    "energy": "medium",
+    "contentDensity": "medium",
+    "artSlot": { "anchor": "top", "y0": 0.02, "y1": 0.46 },
+    "keywords": [
+      "bubbles",
+      "bubble garden",
+      "kids app",
+      "education",
+      "habits",
+      "pets",
+      "playful welcome",
+      "onboarding"
+    ],
+    "useWhen": [
+      "A children's, education, habit, or pet app needs a friendly onboarding screen.",
+      "A short illustration or title can share the upper half with small, softly colored bubble lights.",
+      "The lower half needs to stay open for onboarding copy and a primary action."
+    ],
+    "avoidWhen": [
+      "The brand needs a formal, restrained, or highly technical first impression.",
+      "Large glass-like blobs or one centered hero light should dominate the artwork.",
+      "The screen needs a static background for a long reading or pricing layout."
+    ],
+    "pairsWith": [
+      "background-constellation",
+      "background-horizon-fade",
+      "background-soft-mesh",
+      "background-pastel-haze"
+    ],
+    "blockFit": {
+      "base-onboarding-block": {
+        "status": "fits",
+        "conditions": [
+          "Pass it as the block's `background` prop; the header and all text sit on the opaque sheet below `sheetTop`.",
+          "Use `sheetTop=0.46` to reveal the bubbles above the calm-zone start at y = 0.50; short containers automatically move the sheet up to 0.2."
+        ]
+      }
+    }
+  }
+}

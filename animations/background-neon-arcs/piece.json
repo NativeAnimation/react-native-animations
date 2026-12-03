@@ -57,7 +57,8 @@
       "background-night-mesh",
       "background-vivid-wash",
       "background-sunburst",
-      "background-pulse-beam"
+      "background-pulse-beam",
+      "background-candy-glow"
     ],
     "blockFit": {
       "base-sign-in-block": {

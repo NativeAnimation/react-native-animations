@@ -60,7 +60,8 @@
       "background-pinstripe",
       "background-dot-matrix",
       "background-orbit-rings",
-      "background-ledger-lines"
+      "background-ledger-lines",
+      "background-aperture"
     ],
     "blockFit": {
       "base-onboarding-block": {

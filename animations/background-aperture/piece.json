@@ -1,0 +1,72 @@
+{
+  "id": "background-aperture",
+  "title": "Aperture Background",
+  "component": "ApertureBackground",
+  "kind": "background",
+  "family": "base",
+  "license": "MIT",
+  "files": ["ApertureBackground.tsx", "index.ts", "LICENSE", "README.md"],
+  "registryDependencies": ["base-background", "base-theme"],
+  "platforms": {
+    "ios": "unverified",
+    "android": "unverified",
+    "web": "unverified"
+  },
+  "tags": [
+    "family-base",
+    "background",
+    "screen-paywall",
+    "style-precise-geometry",
+    "animated"
+  ],
+  "expoSdk": 58,
+  "dependencies": {},
+  "background": {
+    "schemaVersion": 1,
+    "screens": {
+      "primary": "paywall",
+      "secondary": ["onboarding", "splash"]
+    },
+    "direction": "precise-geometry",
+    "tone": ["precise", "focused", "technical", "premium"],
+    "energy": "low",
+    "contentDensity": "high",
+    "artSlot": { "anchor": "top", "y0": 0.05, "y1": 0.43 },
+    "keywords": [
+      "camera aperture",
+      "camera lens",
+      "shutter blades",
+      "photography",
+      "video creator",
+      "creator tools",
+      "pro camera",
+      "subscription",
+      "upgrade"
+    ],
+    "useWhen": [
+      "A camera, photography, video, or creator app needs a precise, premium upgrade screen.",
+      "One lens, camera preview, or product object sits around y = 0.25, with plans and the main action below y = 0.5.",
+      "Slowly turning open arc segments should frame the hero while the fine grid stays in the background."
+    ],
+    "avoidWhen": [
+      "The screen needs full concentric rings, a radar sweep, or an orbiting splash mark.",
+      "The brand is soft, handmade, organic, or strongly editorial.",
+      "The upper half contains dense text instead of one hero object."
+    ],
+    "pairsWith": [
+      "background-blueprint",
+      "background-ledger-lines",
+      "background-pinstripe",
+      "background-dot-matrix"
+    ],
+    "blockFit": {
+      "base-plans-block": {
+        "status": "fits",
+        "conditions": [
+          "Pass it as the block's `background`; the plan copy and controls remain on the opaque sheet.",
+          "Use `sheetTop=0.52` to show the aperture artwork above the calm-zone start at y = 0.5."
+        ]
+      }
+    }
+  }
+}

@@ -51,7 +51,8 @@
     "pairsWith": [
       "background-starfield",
       "background-horizon-fade",
-      "background-night-mesh"
+      "background-night-mesh",
+      "background-bubble-garden"
     ],
     "blockFit": {
       "base-onboarding-block": {

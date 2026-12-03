@@ -1,0 +1,62 @@
+{
+  "id": "background-dawn-halo",
+  "title": "Dawn Halo Background",
+  "component": "DawnHaloBackground",
+  "kind": "background",
+  "family": "base",
+  "license": "MIT",
+  "files": ["DawnHaloBackground.tsx", "index.ts", "LICENSE", "README.md"],
+  "registryDependencies": ["base-background", "base-theme"],
+  "platforms": {
+    "ios": "unverified",
+    "android": "unverified",
+    "web": "unverified"
+  },
+  "tags": [
+    "family-base",
+    "background",
+    "screen-splash",
+    "style-soft-atmosphere",
+    "animated"
+  ],
+  "expoSdk": 58,
+  "dependencies": {},
+  "background": {
+    "schemaVersion": 1,
+    "screens": {
+      "primary": "splash",
+      "secondary": ["onboarding", "empty-state"]
+    },
+    "direction": "soft-atmosphere",
+    "tone": ["calm", "warm", "hopeful"],
+    "energy": "low",
+    "contentDensity": "low",
+    "artSlot": { "anchor": "center", "y0": 0.25, "y1": 0.6, "centerY": 0.42 },
+    "keywords": [
+      "sunrise",
+      "dawn",
+      "halo",
+      "meditation",
+      "sleep",
+      "morning routine",
+      "splash screen",
+      "wellness"
+    ],
+    "useWhen": [
+      "A meditation, sleep, wellness, or morning-routine app needs a gentle logo reveal.",
+      "A centered logo and one short line of copy need a calm zone from y = 0.40 to 0.60.",
+      "Slow breathing light should make a quiet splash feel warm without a busy animation."
+    ],
+    "avoidWhen": [
+      "The screen needs a bright, centered bloom that fills the logo area.",
+      "The splash includes several lines of copy or controls outside the centered calm zone.",
+      "A sharp, geometric, high-energy reveal is part of the brand."
+    ],
+    "pairsWith": [
+      "background-mist-bloom",
+      "background-horizon-fade",
+      "background-soft-mesh"
+    ],
+    "blockFit": {}
+  }
+}

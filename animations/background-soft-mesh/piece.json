@@ -50,7 +50,10 @@
       "background-horizon-fade",
       "background-glass-blobs",
       "background-mist-bloom",
-      "background-velvet-dusk"
+      "background-velvet-dusk",
+      "background-pastel-haze",
+      "background-dawn-halo",
+      "background-bubble-garden"
     ],
     "blockFit": {
       "base-plans-block": {

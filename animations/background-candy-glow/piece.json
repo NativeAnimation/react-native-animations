@@ -1,0 +1,70 @@
+{
+  "id": "background-candy-glow",
+  "title": "Candy Glow Background",
+  "component": "CandyGlowBackground",
+  "kind": "background",
+  "family": "base",
+  "license": "MIT",
+  "files": ["CandyGlowBackground.tsx", "index.ts", "LICENSE", "README.md"],
+  "registryDependencies": ["base-background", "base-theme"],
+  "platforms": {
+    "ios": "unverified",
+    "android": "unverified",
+    "web": "unverified"
+  },
+  "tags": [
+    "family-base",
+    "background",
+    "screen-sign-in",
+    "style-expressive-light",
+    "animated"
+  ],
+  "expoSdk": 58,
+  "dependencies": {},
+  "background": {
+    "schemaVersion": 1,
+    "screens": {
+      "primary": "sign-in",
+      "secondary": ["onboarding", "empty-state"]
+    },
+    "direction": "expressive-light",
+    "tone": ["playful", "friendly", "vivid"],
+    "energy": "high",
+    "contentDensity": "medium",
+    "artSlot": { "anchor": "top", "y0": 0.02, "y1": 0.46 },
+    "keywords": [
+      "candy",
+      "colorful glow",
+      "kids app",
+      "casual game",
+      "social",
+      "playful sign in",
+      "saturated lights"
+    ],
+    "useWhen": [
+      "A casual game, children's app, or social product needs a bright sign-in screen.",
+      "The form and primary action sit in the lower half under a playful canopy of colorful light.",
+      "A vivid, friendly impression should come from theme-recolored lights rather than decorative stars."
+    ],
+    "avoidWhen": [
+      "The brand needs restrained, professional, or low-stimulation sign-in visuals.",
+      "The form begins above y = 0.48 and cannot sit on an opaque surface.",
+      "A pastel, gentle welcome or a small number of large frosted shapes better matches the app."
+    ],
+    "pairsWith": [
+      "background-neon-arcs",
+      "background-pulse-beam",
+      "background-vivid-wash",
+      "background-aurora-veil"
+    ],
+    "blockFit": {
+      "base-sign-in-block": {
+        "status": "fits",
+        "conditions": [
+          "Pass it as the block's `background` prop; the header and all text sit on the opaque sheet below `sheetTop`.",
+          "Use `sheetTop=0.44` to reveal the lights above the calm-zone start at y = 0.48; short containers automatically move the sheet up to 0.2."
+        ]
+      }
+    }
+  }
+}

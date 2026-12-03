@@ -57,7 +57,9 @@
       "background-soft-mesh",
       "background-glass-blobs",
       "background-soft-ripples",
-      "background-velvet-dusk"
+      "background-velvet-dusk",
+      "background-pastel-haze",
+      "background-dawn-halo"
     ],
     "blockFit": {}
   }

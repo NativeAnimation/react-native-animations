@@ -1,0 +1,65 @@
+{
+  "id": "background-pastel-haze",
+  "title": "Pastel Haze Background",
+  "component": "PastelHazeBackground",
+  "kind": "background",
+  "family": "base",
+  "license": "MIT",
+  "files": ["PastelHazeBackground.tsx", "index.ts", "LICENSE", "README.md"],
+  "registryDependencies": ["base-background", "base-theme"],
+  "platforms": {
+    "ios": "unverified",
+    "android": "unverified",
+    "web": "unverified"
+  },
+  "tags": [
+    "family-base",
+    "background",
+    "screen-empty-state",
+    "style-soft-atmosphere"
+  ],
+  "expoSdk": 58,
+  "dependencies": {},
+  "background": {
+    "schemaVersion": 1,
+    "screens": {
+      "primary": "empty-state",
+      "secondary": ["onboarding", "splash"]
+    },
+    "direction": "soft-atmosphere",
+    "tone": ["gentle", "pastel", "welcoming", "calm"],
+    "energy": "low",
+    "contentDensity": "low",
+    "artSlot": { "anchor": "center", "y0": 0.28, "y1": 0.72, "centerY": 0.5 },
+    "keywords": [
+      "pastel haze",
+      "soft mist",
+      "wellness",
+      "journaling",
+      "habits",
+      "empty state",
+      "nothing here yet",
+      "gentle gradient",
+      "calm app",
+      "centered icon"
+    ],
+    "useWhen": [
+      "A wellness, journaling, habit, or personal-growth app needs a gentle nothing-here-yet screen.",
+      "A centered icon, a short message, and one or two lines of copy need a quiet zone from about y = 0.28 to y = 0.72.",
+      "Soft color around the phone edges should add warmth without becoming the main event."
+    ],
+    "avoidWhen": [
+      "The empty state should feel energetic, celebratory, or use crisp concentric wave lines.",
+      "A fixed bottom action must sit directly on the background; place it on an opaque surface instead.",
+      "The app needs a saturated diagonal color wash or sharp high-contrast shapes."
+    ],
+    "pairsWith": [
+      "background-soft-ripples",
+      "background-soft-mesh",
+      "background-mist-bloom",
+      "background-horizon-fade",
+      "background-bubble-garden"
+    ],
+    "blockFit": {}
+  }
+}

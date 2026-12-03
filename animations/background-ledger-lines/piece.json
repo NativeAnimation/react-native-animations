@@ -46,7 +46,8 @@
       "background-quiet-grid",
       "background-pinstripe",
       "background-dot-matrix",
-      "background-linen"
+      "background-linen",
+      "background-aperture"
     ],
     "blockFit": {
       "base-onboarding-block": {

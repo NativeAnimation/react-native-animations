@@ -51,7 +51,10 @@
       "background-glass-blobs",
       "background-paper-dots",
       "background-mist-bloom",
-      "background-velvet-dusk"
+      "background-velvet-dusk",
+      "background-pastel-haze",
+      "background-dawn-halo",
+      "background-bubble-garden"
     ],
     "blockFit": {
       "base-onboarding-block": {

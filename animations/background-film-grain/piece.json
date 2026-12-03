@@ -55,7 +55,8 @@
       "background-topo-lines",
       "background-halftone",
       "background-linen",
-      "background-ink-bloom"
+      "background-ink-bloom",
+      "background-riso-print"
     ],
     "blockFit": {
       "base-onboarding-block": {

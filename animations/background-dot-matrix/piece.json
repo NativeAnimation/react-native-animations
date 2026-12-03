@@ -50,7 +50,8 @@
       "background-pulse-rings",
       "background-blueprint",
       "background-radar-sweep",
-      "background-ledger-lines"
+      "background-ledger-lines",
+      "background-aperture"
     ],
     "blockFit": {}
   }

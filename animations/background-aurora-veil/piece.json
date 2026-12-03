@@ -53,7 +53,8 @@
       "background-night-mesh",
       "background-vivid-wash",
       "background-neon-arcs",
-      "background-pulse-beam"
+      "background-pulse-beam",
+      "background-candy-glow"
     ],
     "blockFit": {
       "base-onboarding-block": {
