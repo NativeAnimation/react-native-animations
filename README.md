@@ -6,6 +6,9 @@ and **Skia**. Copy a folder into your project and own the code: no runtime depen
 These are the free pieces of [Native Animation](https://nativeanimation.com), a catalog of premium React Native
 animations: onboarding screens, carousels, paywalls, loaders, liquid glass tab bars and micro-interactions.
 
+New to motion in React Native? Read the [React Native animations guide](https://nativeanimation.com/guides/react-native-animations):
+Animated vs Reanimated, gestures, layout animations, Skia, Lottie, performance and Reduce Motion, with copy-paste examples.
+
 | Animation | Preview | What it is |
 |---|---|---|
 | [Shimmer Skeleton](animations/shimmer-skeleton) | <a href="https://nativeanimation.com/animations/shimmer-skeleton"><img src="media/shimmer-skeleton.gif" width="120" alt="shimmer skeleton React Native animation preview"></a> | A React Native **skeleton loader** with a synchronized diagonal shimmer for loading placeholders. |
