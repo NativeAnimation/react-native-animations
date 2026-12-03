@@ -52,7 +52,8 @@
       "background-soft-grid",
       "background-orbit-rings",
       "background-blueprint",
-      "background-radar-sweep"
+      "background-radar-sweep",
+      "background-ledger-lines"
     ],
     "blockFit": {
       "base-sign-in-block": {

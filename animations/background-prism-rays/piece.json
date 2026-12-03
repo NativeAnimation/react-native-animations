@@ -57,7 +57,8 @@
     "pairsWith": [
       "background-aurora-veil",
       "background-ribbon-waves",
-      "background-night-mesh"
+      "background-night-mesh",
+      "background-pulse-beam"
     ],
     "blockFit": {}
   }

@@ -57,7 +57,8 @@
       "background-orbit-rings",
       "background-halo-spotlight",
       "background-blueprint",
-      "background-radar-sweep"
+      "background-radar-sweep",
+      "background-ledger-lines"
     ],
     "blockFit": {
       "base-sign-in-block": {

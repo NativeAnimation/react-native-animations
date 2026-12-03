@@ -53,7 +53,9 @@
       "background-paper-dots",
       "background-terrain-calm",
       "background-topo-lines",
-      "background-halftone"
+      "background-halftone",
+      "background-linen",
+      "background-ink-bloom"
     ],
     "blockFit": {
       "base-onboarding-block": {

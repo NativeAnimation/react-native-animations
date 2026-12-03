@@ -59,7 +59,8 @@
       "background-quiet-grid",
       "background-pinstripe",
       "background-dot-matrix",
-      "background-orbit-rings"
+      "background-orbit-rings",
+      "background-ledger-lines"
     ],
     "blockFit": {
       "base-onboarding-block": {

@@ -51,7 +51,9 @@
       "background-soft-grid",
       "background-horizon-fade",
       "background-quiet-grid",
-      "background-halftone"
+      "background-halftone",
+      "background-linen",
+      "background-ink-bloom"
     ],
     "blockFit": {}
   }

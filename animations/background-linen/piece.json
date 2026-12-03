@@ -1,0 +1,76 @@
+{
+  "id": "background-linen",
+  "title": "Linen Background",
+  "component": "LinenBackground",
+  "kind": "background",
+  "family": "base",
+  "license": "MIT",
+  "files": ["LinenBackground.tsx", "index.ts", "LICENSE", "README.md"],
+  "registryDependencies": ["base-background", "base-theme"],
+  "platforms": {
+    "ios": "unverified",
+    "android": "unverified",
+    "web": "unverified"
+  },
+  "tags": [
+    "family-base",
+    "background",
+    "screen-sign-in",
+    "style-editorial-texture"
+  ],
+  "expoSdk": 58,
+  "dependencies": {},
+  "background": {
+    "schemaVersion": 1,
+    "screens": {
+      "primary": "sign-in",
+      "secondary": ["onboarding", "empty-state"]
+    },
+    "direction": "editorial-texture",
+    "tone": ["quiet", "tactile", "warm", "crafted"],
+    "energy": "low",
+    "contentDensity": "high",
+    "artSlot": { "anchor": "top", "y0": 0.02, "y1": 0.42 },
+    "keywords": [
+      "linen",
+      "woven fabric",
+      "crosshatch",
+      "paper grain",
+      "craft",
+      "fashion",
+      "home",
+      "journal",
+      "bookstore",
+      "sign in"
+    ],
+    "useWhen": [
+      "A sign-in screen for a journal, bookstore, craft, fashion, or home app needs a warm tactile surface.",
+      "The logo sits above a form that begins around y = 0.46 and continues through the calm lower half.",
+      "A static editorial texture should feel softer than a technical one-direction pinstripe."
+    ],
+    "avoidWhen": [
+      "The brand needs crisp technical lines or a high-contrast grid.",
+      "The form or headline must sit in the upper 46% of the screen.",
+      "The app needs a vivid, high-energy color field."
+    ],
+    "pairsWith": [
+      "background-paper-dots",
+      "background-film-grain",
+      "background-topo-lines",
+      "background-terrain-calm",
+      "background-halftone",
+      "background-ink-bloom",
+      "background-ledger-lines"
+    ],
+    "blockFit": {
+      "base-sign-in-block": {
+        "status": "fits",
+        "conditions": [
+          "Pass it as the block's `background`; the header and form remain on the opaque sheet.",
+          "Use `sheetTop=0.46` to reveal the woven artwork above the calm-zone start at y = 0.46.",
+          "Keep the focused field visible on the sheet when the keyboard opens."
+        ]
+      }
+    }
+  }
+}

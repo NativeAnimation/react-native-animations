@@ -56,7 +56,9 @@
       "background-terrain-calm",
       "background-paper-dots",
       "background-horizon-fade",
-      "background-halftone"
+      "background-halftone",
+      "background-linen",
+      "background-ink-bloom"
     ],
     "blockFit": {
       "base-onboarding-block": {

@@ -1,0 +1,61 @@
+{
+  "id": "background-ledger-lines",
+  "title": "Ledger Lines Background",
+  "component": "LedgerLinesBackground",
+  "kind": "background",
+  "family": "base",
+  "license": "MIT",
+  "files": ["LedgerLinesBackground.tsx", "index.ts", "LICENSE", "README.md"],
+  "registryDependencies": ["base-background", "base-theme"],
+  "platforms": {
+    "ios": "unverified",
+    "android": "unverified",
+    "web": "unverified"
+  },
+  "tags": ["family-base", "background", "screen-onboarding", "style-lines"],
+  "expoSdk": 58,
+  "dependencies": {},
+  "background": {
+    "schemaVersion": 1,
+    "screens": { "primary": "onboarding", "secondary": ["sign-in", "paywall"] },
+    "direction": "precise-geometry",
+    "tone": ["structured", "trustworthy", "quiet"],
+    "energy": "low",
+    "contentDensity": "high",
+    "artSlot": { "anchor": "top", "y0": 0.1, "y1": 0.46 },
+    "keywords": [
+      "ledger",
+      "ruled paper",
+      "finance",
+      "budget",
+      "spreadsheet",
+      "productivity",
+      "notes"
+    ],
+    "useWhen": [
+      "Finance, budgeting, productivity or note-taking onboarding uses a compact illustration above the headline.",
+      "A structured paper texture should feel orderly without looking like a drafting grid.",
+      "The lower half needs a calm area for explanatory copy and a next-step button."
+    ],
+    "avoidWhen": [
+      "The product needs a full blueprint grid with measurement arcs.",
+      "A colorful or playful welcome should dominate the first impression."
+    ],
+    "pairsWith": [
+      "background-blueprint",
+      "background-quiet-grid",
+      "background-pinstripe",
+      "background-dot-matrix",
+      "background-linen"
+    ],
+    "blockFit": {
+      "base-onboarding-block": {
+        "status": "fits",
+        "conditions": [
+          "Pass it as the block's `background` prop; the header and copy sit on the opaque sheet below `sheetTop`.",
+          "Use `sheetTop=0.46` to reveal the upper illustration glow above the calm-zone start at y = 0.5."
+        ]
+      }
+    }
+  }
+}

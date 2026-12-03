@@ -55,7 +55,9 @@
       "background-paper-dots",
       "background-film-grain",
       "background-topo-lines",
-      "background-terrain-calm"
+      "background-terrain-calm",
+      "background-linen",
+      "background-ink-bloom"
     ],
     "blockFit": {
       "base-plans-block": {

@@ -1,0 +1,70 @@
+{
+  "id": "background-ink-bloom",
+  "title": "Ink Bloom Background",
+  "component": "InkBloomBackground",
+  "kind": "background",
+  "family": "base",
+  "license": "MIT",
+  "files": ["InkBloomBackground.tsx", "index.ts", "LICENSE", "README.md"],
+  "registryDependencies": ["base-background", "base-theme"],
+  "platforms": {
+    "ios": "unverified",
+    "android": "unverified",
+    "web": "unverified"
+  },
+  "tags": [
+    "family-base",
+    "background",
+    "screen-splash",
+    "style-editorial-texture",
+    "animated"
+  ],
+  "expoSdk": 58,
+  "dependencies": {},
+  "background": {
+    "schemaVersion": 1,
+    "screens": {
+      "primary": "splash",
+      "secondary": ["empty-state", "onboarding"]
+    },
+    "direction": "editorial-texture",
+    "tone": ["artful", "quiet", "tactile", "cultural"],
+    "energy": "low",
+    "contentDensity": "low",
+    "artSlot": { "anchor": "center", "y0": 0.4, "y1": 0.6, "centerY": 0.5 },
+    "keywords": [
+      "ink drop",
+      "ink bloom",
+      "blotting paper",
+      "water rings",
+      "editorial",
+      "reading",
+      "culture",
+      "art",
+      "splash",
+      "logo"
+    ],
+    "useWhen": [
+      "A reading, culture, or art app needs a tactile splash screen that feels printed or painted.",
+      "A logo and one short line sit in a narrow centered calm zone.",
+      "Slow, barely noticed motion is welcome around the mark."
+    ],
+    "avoidWhen": [
+      "The brand needs crisp geometric rings or a spotless gradient surface.",
+      "The screen contains long copy or interactive controls.",
+      "The splash must feel energetic, glossy, or futuristic."
+    ],
+    "pairsWith": [
+      "background-paper-dots",
+      "background-film-grain",
+      "background-topo-lines",
+      "background-terrain-calm",
+      "background-halftone",
+      "background-linen",
+      "background-mist-bloom",
+      "background-soft-ripples",
+      "background-velvet-dusk"
+    ],
+    "blockFit": {}
+  }
+}

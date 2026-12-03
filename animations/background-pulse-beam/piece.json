@@ -1,0 +1,75 @@
+{
+  "id": "background-pulse-beam",
+  "title": "Pulse Beam Background",
+  "component": "PulseBeamBackground",
+  "kind": "background",
+  "family": "base",
+  "license": "MIT",
+  "files": ["PulseBeamBackground.tsx", "index.ts", "LICENSE", "README.md"],
+  "registryDependencies": ["base-background", "base-theme"],
+  "platforms": {
+    "ios": "unverified",
+    "android": "unverified",
+    "web": "unverified"
+  },
+  "tags": [
+    "family-base",
+    "background",
+    "screen-sign-in",
+    "style-beam",
+    "animated"
+  ],
+  "expoSdk": 58,
+  "dependencies": {},
+  "background": {
+    "schemaVersion": 1,
+    "screens": {
+      "primary": "sign-in",
+      "secondary": ["onboarding", "splash"]
+    },
+    "direction": "expressive-light",
+    "tone": ["vivid", "focused", "energetic"],
+    "energy": "high",
+    "contentDensity": "high",
+    "artSlot": {
+      "anchor": "top",
+      "y0": 0.04,
+      "y1": 0.46
+    },
+    "keywords": [
+      "light beam",
+      "diagonal beam",
+      "pulse",
+      "gaming",
+      "music",
+      "streaming",
+      "night fitness",
+      "sign in"
+    ],
+    "useWhen": [
+      "Gaming, music, streaming or nighttime fitness needs an energetic sign-in backdrop.",
+      "A compact brand mark can sit near the upper-right light source, with the form below the midpoint.",
+      "A single diagonal beam feels more focused than a centered fan or multiple stage lights."
+    ],
+    "avoidWhen": [
+      "The screen should feel calm, understated or suitable for a long text-heavy form.",
+      "The main illustration or logo belongs in the lower half."
+    ],
+    "pairsWith": [
+      "background-neon-arcs",
+      "background-aurora-veil",
+      "background-vivid-wash",
+      "background-prism-rays"
+    ],
+    "blockFit": {
+      "base-sign-in-block": {
+        "status": "fits",
+        "conditions": [
+          "Pass it as the block's `background` prop; form content sits on the opaque sheet below `sheetTop`.",
+          "Use `sheetTop=0.44` to expose the beam above the calm-zone start at y = 0.48.",
+          "Keep keyboard-focused fields visible on the sheet when the keyboard opens."
+        ]
+      }
+    }
+  }
+}

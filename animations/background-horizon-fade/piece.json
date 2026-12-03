@@ -50,7 +50,8 @@
       "background-soft-mesh",
       "background-glass-blobs",
       "background-paper-dots",
-      "background-mist-bloom"
+      "background-mist-bloom",
+      "background-velvet-dusk"
     ],
     "blockFit": {
       "base-onboarding-block": {

@@ -48,7 +48,8 @@
     "pairsWith": [
       "background-soft-mesh",
       "background-horizon-fade",
-      "background-twin-halos"
+      "background-twin-halos",
+      "background-velvet-dusk"
     ],
     "blockFit": {
       "base-sign-in-block": {

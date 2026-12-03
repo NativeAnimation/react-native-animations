@@ -1,0 +1,67 @@
+{
+  "id": "background-velvet-dusk",
+  "title": "Velvet Dusk Background",
+  "component": "VelvetDuskBackground",
+  "kind": "background",
+  "family": "base",
+  "license": "MIT",
+  "files": ["VelvetDuskBackground.tsx", "index.ts", "LICENSE", "README.md"],
+  "registryDependencies": ["base-background", "base-theme"],
+  "platforms": {
+    "ios": "unverified",
+    "android": "unverified",
+    "web": "unverified"
+  },
+  "tags": [
+    "family-base",
+    "background",
+    "screen-paywall",
+    "style-gradient",
+    "animated"
+  ],
+  "expoSdk": 58,
+  "dependencies": {},
+  "background": {
+    "schemaVersion": 1,
+    "screens": { "primary": "paywall", "secondary": ["onboarding", "splash"] },
+    "direction": "soft-atmosphere",
+    "tone": ["calm", "premium", "warm"],
+    "energy": "low",
+    "contentDensity": "high",
+    "artSlot": { "anchor": "top", "y0": 0.04, "y1": 0.48 },
+    "keywords": [
+      "sunset",
+      "dusk",
+      "velvet",
+      "wellness",
+      "sleep",
+      "meditation",
+      "premium upgrade"
+    ],
+    "useWhen": [
+      "A wellness, sleep or meditation paywall should feel calm and premium.",
+      "The title or a small illustration sits above plans and a call to action in the lower half.",
+      "A broad, softly breathing color field is preferred over distinct blobs or geometric shapes."
+    ],
+    "avoidWhen": [
+      "The paywall needs a bright, high-energy entertainment look.",
+      "Text or controls must sit directly over the upper glow rather than on a calm zone or opaque card."
+    ],
+    "pairsWith": [
+      "background-soft-mesh",
+      "background-horizon-fade",
+      "background-corner-glow",
+      "background-mist-bloom",
+      "background-ink-bloom"
+    ],
+    "blockFit": {
+      "base-plans-block": {
+        "status": "fits",
+        "conditions": [
+          "Pass it as the block's `background` prop; plan details and text sit on the opaque sheet below `sheetTop`.",
+          "Use `sheetTop=0.46` to reveal the artwork above the calm-zone start at y = 0.5."
+        ]
+      }
+    }
+  }
+}

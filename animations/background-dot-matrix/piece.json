@@ -49,7 +49,8 @@
       "background-soft-grid",
       "background-pulse-rings",
       "background-blueprint",
-      "background-radar-sweep"
+      "background-radar-sweep",
+      "background-ledger-lines"
     ],
     "blockFit": {}
   }
