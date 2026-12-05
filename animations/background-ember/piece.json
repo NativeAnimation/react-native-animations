@@ -25,7 +25,7 @@
     "schemaVersion": 1,
     "screens": {
       "primary": "splash",
-      "secondary": ["onboarding", "paywall", "sign-in", "empty-state"]
+      "secondary": ["onboarding", "sign-in"]
     },
     "direction": "expressive-light",
     "tone": ["warm", "energetic", "bold", "optimistic"],

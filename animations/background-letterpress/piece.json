@@ -24,7 +24,7 @@
     "schemaVersion": 1,
     "screens": {
       "primary": "sign-in",
-      "secondary": ["onboarding", "paywall", "empty-state", "splash"]
+      "secondary": ["onboarding", "paywall"]
     },
     "direction": "editorial-texture",
     "tone": ["tactile", "quiet", "editorial", "printed"],
