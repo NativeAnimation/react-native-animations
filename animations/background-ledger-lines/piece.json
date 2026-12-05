@@ -47,7 +47,8 @@
       "background-pinstripe",
       "background-dot-matrix",
       "background-linen",
-      "background-aperture"
+      "background-aperture",
+      "background-isobar"
     ],
     "blockFit": {
       "base-onboarding-block": {

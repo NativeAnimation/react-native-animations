@@ -1,0 +1,74 @@
+{
+  "id": "background-festival-lights",
+  "title": "Festival Lights Background",
+  "component": "FestivalLightsBackground",
+  "kind": "background",
+  "family": "base",
+  "license": "MIT",
+  "files": ["FestivalLightsBackground.tsx", "index.ts", "LICENSE", "README.md"],
+  "registryDependencies": ["base-background", "base-theme"],
+  "platforms": {
+    "ios": "unverified",
+    "android": "unverified",
+    "web": "unverified"
+  },
+  "tags": [
+    "family-base",
+    "background",
+    "screen-empty-state",
+    "style-expressive-light",
+    "animated"
+  ],
+  "expoSdk": 58,
+  "dependencies": {},
+  "background": {
+    "schemaVersion": 1,
+    "screens": {
+      "primary": "empty-state",
+      "secondary": ["onboarding", "paywall", "sign-in", "splash"]
+    },
+    "direction": "expressive-light",
+    "tone": ["festive", "bright", "celebratory", "energetic"],
+    "energy": "high",
+    "contentDensity": "medium",
+    "artSlot": {
+      "anchor": "top",
+      "y0": 0.04,
+      "y1": 0.32
+    },
+    "keywords": [
+      "festival",
+      "party",
+      "events",
+      "celebration",
+      "achievement",
+      "no events",
+      "all caught up",
+      "empty state"
+    ],
+    "useWhen": [
+      "A festive events, ticketing, or community app needs an upbeat no-events or all-caught-up screen.",
+      "The centered icon, brief message, and button fit in the calm middle area."
+    ],
+    "avoidWhen": [
+      "The product tone should feel quiet, formal, or understated.",
+      "Important text or controls must span the upper edge lights without an opaque surface."
+    ],
+    "pairsWith": [
+      "background-aurora-veil",
+      "background-ribbon-waves",
+      "background-night-mesh",
+      "background-bias-stripes",
+      "background-conic-burst",
+      "background-stage-beams",
+      "background-vivid-wash",
+      "background-neon-arcs",
+      "background-candy-glow",
+      "background-pulse-beam",
+      "background-prism-rays",
+      "background-sunburst",
+      "background-ember"
+    ],
+    "blockFit": {}
+  }
+}

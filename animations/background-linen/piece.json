@@ -61,7 +61,8 @@
       "background-halftone",
       "background-ink-bloom",
       "background-ledger-lines",
-      "background-riso-print"
+      "background-riso-print",
+      "background-watermark"
     ],
     "blockFit": {
       "base-sign-in-block": {

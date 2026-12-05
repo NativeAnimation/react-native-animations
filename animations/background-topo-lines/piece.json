@@ -58,7 +58,9 @@
       "background-horizon-fade",
       "background-halftone",
       "background-linen",
-      "background-ink-bloom"
+      "background-ink-bloom",
+      "background-letterpress",
+      "background-watermark"
     ],
     "blockFit": {
       "base-onboarding-block": {

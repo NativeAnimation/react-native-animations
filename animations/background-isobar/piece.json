@@ -1,0 +1,69 @@
+{
+  "id": "background-isobar",
+  "title": "Isobar Background",
+  "component": "IsobarBackground",
+  "kind": "background",
+  "family": "base",
+  "license": "MIT",
+  "files": ["IsobarBackground.tsx", "index.ts", "LICENSE", "README.md"],
+  "registryDependencies": ["base-background", "base-theme"],
+  "platforms": {
+    "ios": "unverified",
+    "android": "unverified",
+    "web": "unverified"
+  },
+  "tags": [
+    "family-base",
+    "background",
+    "screen-empty-state",
+    "style-precise-geometry"
+  ],
+  "expoSdk": 58,
+  "dependencies": {},
+  "background": {
+    "schemaVersion": 1,
+    "screens": {
+      "primary": "empty-state",
+      "secondary": ["onboarding", "paywall", "sign-in", "splash"]
+    },
+    "direction": "precise-geometry",
+    "tone": ["technical", "clear", "trustworthy", "focused"],
+    "energy": "low",
+    "contentDensity": "low",
+    "artSlot": {
+      "anchor": "top",
+      "y0": 0.02,
+      "y1": 0.34
+    },
+    "keywords": [
+      "isobars",
+      "weather map",
+      "contour lines",
+      "no routes",
+      "travel",
+      "logistics",
+      "forecast",
+      "empty state"
+    ],
+    "useWhen": [
+      "A weather, travel, mapping, or logistics app needs a calm no-results or no-routes screen.",
+      "Fine, regular map contours should sit above and to the right of centered empty-state content.",
+      "A quiet technical mood should feel more geographic than a grid or radar display."
+    ],
+    "avoidWhen": [
+      "The screen needs soft organic terrain contours or fluid ripples.",
+      "The brand needs a vivid, high-contrast illustration or animated sweep.",
+      "Dense copy or controls must sit in the upper-right contour field."
+    ],
+    "pairsWith": [
+      "background-quiet-grid",
+      "background-soft-grid",
+      "background-blueprint",
+      "background-radar-sweep",
+      "background-dot-matrix",
+      "background-orbit-rings",
+      "background-ledger-lines"
+    ],
+    "blockFit": {}
+  }
+}

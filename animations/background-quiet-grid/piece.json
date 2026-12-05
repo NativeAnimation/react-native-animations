@@ -58,7 +58,8 @@
       "background-halo-spotlight",
       "background-blueprint",
       "background-radar-sweep",
-      "background-ledger-lines"
+      "background-ledger-lines",
+      "background-isobar"
     ],
     "blockFit": {
       "base-sign-in-block": {

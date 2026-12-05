@@ -57,7 +57,9 @@
       "background-soft-grid",
       "background-halftone",
       "background-linen",
-      "background-ink-bloom"
+      "background-ink-bloom",
+      "background-letterpress",
+      "background-watermark"
     ],
     "blockFit": {}
   }

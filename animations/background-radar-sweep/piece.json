@@ -59,7 +59,8 @@
       "background-blueprint",
       "background-quiet-grid",
       "background-dot-matrix",
-      "background-orbit-rings"
+      "background-orbit-rings",
+      "background-isobar"
     ],
     "blockFit": {
       "base-plans-block": {

@@ -54,7 +54,12 @@
       "Text-heavy screens that need the top half.",
       "Serious, quiet or professional tools."
     ],
-    "pairsWith": ["background-aurora-veil", "background-prism-rays"],
+    "pairsWith": [
+      "background-aurora-veil",
+      "background-prism-rays",
+      "background-festival-lights",
+      "background-ember"
+    ],
     "blockFit": {
       "base-onboarding-block": {
         "status": "fits",

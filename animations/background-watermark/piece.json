@@ -1,0 +1,68 @@
+{
+  "id": "background-watermark",
+  "title": "Watermark Background",
+  "component": "WatermarkBackground",
+  "kind": "background",
+  "family": "base",
+  "license": "MIT",
+  "files": ["WatermarkBackground.tsx", "index.ts", "LICENSE", "README.md"],
+  "registryDependencies": ["base-background", "base-theme"],
+  "platforms": {
+    "ios": "unverified",
+    "android": "unverified",
+    "web": "unverified"
+  },
+  "tags": [
+    "family-base",
+    "background",
+    "screen-splash",
+    "style-editorial-texture"
+  ],
+  "expoSdk": 58,
+  "dependencies": {},
+  "background": {
+    "schemaVersion": 1,
+    "screens": {
+      "primary": "splash",
+      "secondary": ["sign-in", "onboarding", "paywall", "empty-state"]
+    },
+    "direction": "editorial-texture",
+    "tone": ["quiet", "tactile", "premium", "formal"],
+    "energy": "low",
+    "contentDensity": "low",
+    "artSlot": {
+      "anchor": "center",
+      "y0": 0.12,
+      "y1": 0.88
+    },
+    "keywords": [
+      "watermark",
+      "paper",
+      "filigree",
+      "luxury",
+      "banking",
+      "notary",
+      "books",
+      "splash screen"
+    ],
+    "useWhen": [
+      "A book, private banking, notary, or luxury brand needs a restrained paper mark behind a centered logo.",
+      "The splash uses a centered logo and at most a short line of copy."
+    ],
+    "avoidWhen": [
+      "The screen needs crisp geometric rings or a high-energy animated reveal.",
+      "A large block of centered copy must remain readable across the middle of the screen."
+    ],
+    "pairsWith": [
+      "background-topo-lines",
+      "background-film-grain",
+      "background-halftone",
+      "background-riso-print",
+      "background-linen",
+      "background-letterpress",
+      "background-paper-dots",
+      "background-terrain-calm"
+    ],
+    "blockFit": {}
+  }
+}

@@ -56,7 +56,8 @@
       "background-soft-grid",
       "background-halo-spotlight",
       "background-blueprint",
-      "background-radar-sweep"
+      "background-radar-sweep",
+      "background-isobar"
     ],
     "blockFit": {}
   }

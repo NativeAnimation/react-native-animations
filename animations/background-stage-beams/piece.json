@@ -50,7 +50,9 @@
     "pairsWith": [
       "background-conic-burst",
       "background-sunburst",
-      "background-prism-rays"
+      "background-prism-rays",
+      "background-festival-lights",
+      "background-ember"
     ],
     "blockFit": {
       "base-plans-block": {

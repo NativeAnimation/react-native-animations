@@ -60,7 +60,9 @@
       "background-aurora-veil",
       "background-vivid-wash",
       "background-prism-rays",
-      "background-candy-glow"
+      "background-candy-glow",
+      "background-festival-lights",
+      "background-ember"
     ],
     "blockFit": {
       "base-sign-in-block": {

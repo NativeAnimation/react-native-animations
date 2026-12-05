@@ -61,7 +61,8 @@
       "background-dot-matrix",
       "background-orbit-rings",
       "background-ledger-lines",
-      "background-aperture"
+      "background-aperture",
+      "background-isobar"
     ],
     "blockFit": {
       "base-onboarding-block": {

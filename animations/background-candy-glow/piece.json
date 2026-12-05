@@ -55,7 +55,9 @@
       "background-neon-arcs",
       "background-pulse-beam",
       "background-vivid-wash",
-      "background-aurora-veil"
+      "background-aurora-veil",
+      "background-festival-lights",
+      "background-ember"
     ],
     "blockFit": {
       "base-sign-in-block": {

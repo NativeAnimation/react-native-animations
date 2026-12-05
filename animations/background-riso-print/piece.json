@@ -56,7 +56,9 @@
       "background-halftone",
       "background-linen",
       "background-film-grain",
-      "background-paper-dots"
+      "background-paper-dots",
+      "background-letterpress",
+      "background-watermark"
     ],
     "blockFit": {
       "base-plans-block": {

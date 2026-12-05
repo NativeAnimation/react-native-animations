@@ -52,7 +52,9 @@
     "pairsWith": [
       "background-sunburst",
       "background-prism-rays",
-      "background-halo-spotlight"
+      "background-halo-spotlight",
+      "background-festival-lights",
+      "background-ember"
     ],
     "blockFit": {
       "base-plans-block": {

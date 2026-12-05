@@ -56,7 +56,9 @@
       "background-halftone",
       "background-linen",
       "background-ink-bloom",
-      "background-riso-print"
+      "background-riso-print",
+      "background-letterpress",
+      "background-watermark"
     ],
     "blockFit": {
       "base-onboarding-block": {

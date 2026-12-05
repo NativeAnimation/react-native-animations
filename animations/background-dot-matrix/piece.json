@@ -51,7 +51,8 @@
       "background-blueprint",
       "background-radar-sweep",
       "background-ledger-lines",
-      "background-aperture"
+      "background-aperture",
+      "background-isobar"
     ],
     "blockFit": {}
   }

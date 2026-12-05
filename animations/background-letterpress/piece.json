@@ -1,0 +1,76 @@
+{
+  "id": "background-letterpress",
+  "title": "Letterpress Background",
+  "component": "LetterpressBackground",
+  "kind": "background",
+  "family": "base",
+  "license": "MIT",
+  "files": ["LetterpressBackground.tsx", "index.ts", "LICENSE", "README.md"],
+  "registryDependencies": ["base-background", "base-theme"],
+  "platforms": {
+    "ios": "unverified",
+    "android": "unverified",
+    "web": "unverified"
+  },
+  "tags": [
+    "family-base",
+    "background",
+    "screen-sign-in",
+    "style-editorial-texture"
+  ],
+  "expoSdk": 58,
+  "dependencies": {},
+  "background": {
+    "schemaVersion": 1,
+    "screens": {
+      "primary": "sign-in",
+      "secondary": ["onboarding", "paywall", "empty-state", "splash"]
+    },
+    "direction": "editorial-texture",
+    "tone": ["tactile", "quiet", "editorial", "printed"],
+    "energy": "low",
+    "contentDensity": "high",
+    "artSlot": {
+      "anchor": "top",
+      "y0": 0.06,
+      "y1": 0.42
+    },
+    "keywords": [
+      "letterpress",
+      "embossed paper",
+      "print",
+      "reading",
+      "newsletter",
+      "legal",
+      "notes",
+      "sign in"
+    ],
+    "useWhen": [
+      "A sign-in screen for a reading, notes, newsletter, publishing, or legal product needs a quiet printed-paper surface.",
+      "Keep the form and actions in the lower calm area or on an opaque sign-in sheet."
+    ],
+    "avoidWhen": [
+      "The screen needs a lively illustration or strong movement behind the form.",
+      "The sign-in layout places unbacked text in the upper artwork area."
+    ],
+    "pairsWith": [
+      "background-topo-lines",
+      "background-film-grain",
+      "background-halftone",
+      "background-riso-print",
+      "background-paper-dots",
+      "background-terrain-calm",
+      "background-ink-bloom",
+      "background-watermark"
+    ],
+    "blockFit": {
+      "base-sign-in-block": {
+        "status": "fits",
+        "conditions": [
+          "Pass it as the block's `background`; the form and actions stay on the opaque sheet.",
+          "Use `sheetTop=0.5` to reveal the artwork above its calm-zone start at y = 0.58."
+        ]
+      }
+    }
+  }
+}

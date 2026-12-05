@@ -58,7 +58,9 @@
       "background-terrain-calm",
       "background-linen",
       "background-ink-bloom",
-      "background-riso-print"
+      "background-riso-print",
+      "background-letterpress",
+      "background-watermark"
     ],
     "blockFit": {
       "base-plans-block": {

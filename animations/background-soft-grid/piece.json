@@ -48,7 +48,8 @@
     "pairsWith": [
       "background-quiet-grid",
       "background-orbit-rings",
-      "background-paper-dots"
+      "background-paper-dots",
+      "background-isobar"
     ],
     "blockFit": {}
   }

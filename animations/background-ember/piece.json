@@ -1,0 +1,74 @@
+{
+  "id": "background-ember",
+  "title": "Ember Background",
+  "component": "EmberBackground",
+  "kind": "background",
+  "family": "base",
+  "license": "MIT",
+  "files": ["EmberBackground.tsx", "index.ts", "LICENSE", "README.md"],
+  "registryDependencies": ["base-background", "base-theme"],
+  "platforms": {
+    "ios": "unverified",
+    "android": "unverified",
+    "web": "unverified"
+  },
+  "tags": [
+    "family-base",
+    "background",
+    "screen-splash",
+    "style-expressive-light",
+    "animated"
+  ],
+  "expoSdk": 58,
+  "dependencies": {},
+  "background": {
+    "schemaVersion": 1,
+    "screens": {
+      "primary": "splash",
+      "secondary": ["onboarding", "paywall", "sign-in", "empty-state"]
+    },
+    "direction": "expressive-light",
+    "tone": ["warm", "energetic", "bold", "optimistic"],
+    "energy": "high",
+    "contentDensity": "low",
+    "artSlot": {
+      "anchor": "center",
+      "y0": 0.34,
+      "y1": 0.66,
+      "centerY": 0.5
+    },
+    "keywords": [
+      "embers",
+      "warm glow",
+      "rising light",
+      "fitness",
+      "sports",
+      "energy",
+      "gaming",
+      "splash",
+      "launch screen",
+      "logo"
+    ],
+    "useWhen": [
+      "A sports, fitness, gaming, or energy app needs a warm, high-energy launch screen.",
+      "A centered logo and one short line of copy fit inside a narrow calm zone.",
+      "A rising lower glow should feel distinct from radial bursts and top-down beams."
+    ],
+    "avoidWhen": [
+      "The brand is cool-toned, restrained, or strictly monochrome.",
+      "The splash includes long copy or interactive controls over the background.",
+      "The brief calls for rays radiating from the center or descending from the top."
+    ],
+    "pairsWith": [
+      "background-aurora-veil",
+      "background-ribbon-waves",
+      "background-night-mesh",
+      "background-festival-lights",
+      "background-conic-burst",
+      "background-stage-beams",
+      "background-pulse-beam",
+      "background-candy-glow"
+    ],
+    "blockFit": {}
+  }
+}
