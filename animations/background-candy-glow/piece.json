@@ -58,7 +58,8 @@
       "background-aurora-veil",
       "background-festival-lights",
       "background-ember",
-      "background-studio-light"
+      "background-studio-light",
+      "background-arcade"
     ],
     "blockFit": {
       "base-sign-in-block": {

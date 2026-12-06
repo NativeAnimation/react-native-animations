@@ -1,0 +1,75 @@
+{
+  "id": "background-upswing",
+  "title": "Upswing Background",
+  "component": "UpswingBackground",
+  "kind": "background",
+  "family": "base",
+  "license": "MIT",
+  "files": ["UpswingBackground.tsx", "index.ts", "LICENSE", "README.md"],
+  "registryDependencies": ["base-background", "base-theme"],
+  "platforms": {
+    "ios": "unverified",
+    "android": "unverified",
+    "web": "unverified"
+  },
+  "tags": [
+    "family-base",
+    "background",
+    "screen-sign-in",
+    "style-grid",
+    "animated"
+  ],
+  "expoSdk": 58,
+  "dependencies": {},
+  "background": {
+    "schemaVersion": 1,
+    "screens": {
+      "primary": "sign-in",
+      "secondary": ["onboarding", "paywall"]
+    },
+    "direction": "precise-geometry",
+    "tone": ["growth", "financial", "trustworthy"],
+    "energy": "low",
+    "contentDensity": "high",
+    "artSlot": {
+      "anchor": "top",
+      "y0": 0.02,
+      "y1": 0.48
+    },
+    "keywords": [
+      "growth chart",
+      "rising graph",
+      "finance",
+      "savings",
+      "investing",
+      "banking",
+      "budget",
+      "productivity",
+      "progress"
+    ],
+    "useWhen": [
+      "Sign-in screens for banking, savings, investing, budgeting or productivity products.",
+      "A rising, optimistic accent should sit above a form in the lower half."
+    ],
+    "avoidWhen": [
+      "The screen needs a literal chart, data labels or dashboard grid.",
+      "Playful lifestyle brands need soft organic shapes instead of precise geometry."
+    ],
+    "pairsWith": [
+      "background-blueprint",
+      "background-aperture",
+      "background-dot-matrix",
+      "background-orbit-rings"
+    ],
+    "blockFit": {
+      "base-sign-in-block": {
+        "status": "fits",
+        "conditions": [
+          "Pass it as the block's `background` prop; the header and all text sit on the opaque sheet below `sheetTop`.",
+          "Use `sheetTop=0.46` to reveal the rising lights above the calm zone, which starts at y = 0.52.",
+          "Scroll the sheet to keep the focused field visible when the keyboard opens."
+        ]
+      }
+    }
+  }
+}

@@ -52,7 +52,8 @@
       "background-radar-sweep",
       "background-ledger-lines",
       "background-aperture",
-      "background-isobar"
+      "background-isobar",
+      "background-upswing"
     ],
     "blockFit": {}
   }

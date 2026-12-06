@@ -1,0 +1,60 @@
+{
+  "id": "background-simmer",
+  "title": "Simmer Background",
+  "component": "SimmerBackground",
+  "kind": "background",
+  "family": "base",
+  "license": "MIT",
+  "files": ["SimmerBackground.tsx", "index.ts", "LICENSE", "README.md"],
+  "registryDependencies": ["base-background", "base-theme"],
+  "platforms": {
+    "ios": "unverified",
+    "android": "unverified",
+    "web": "unverified"
+  },
+  "tags": ["family-base", "background", "screen-empty-state", "style-vapor"],
+  "expoSdk": 58,
+  "dependencies": {},
+  "background": {
+    "schemaVersion": 1,
+    "screens": {
+      "primary": "empty-state",
+      "secondary": ["onboarding", "sign-in"]
+    },
+    "direction": "soft-atmosphere",
+    "tone": ["nourishing", "warm", "welcoming"],
+    "energy": "low",
+    "contentDensity": "low",
+    "artSlot": {
+      "anchor": "center",
+      "y0": 0.78,
+      "y1": 1
+    },
+    "keywords": [
+      "steam",
+      "vapor",
+      "simmer",
+      "cooking",
+      "recipes",
+      "food delivery",
+      "coffee",
+      "restaurant",
+      "hospitality"
+    ],
+    "useWhen": [
+      "Centered empty states in recipe, cooking, coffee, food delivery or restaurant apps.",
+      "A few soft rising columns should frame an icon and two short lines in the center."
+    ],
+    "avoidWhen": [
+      "The screen needs a strong sunrise or one central splash halo.",
+      "The content extends across the lower edge where the vapor gathers."
+    ],
+    "pairsWith": [
+      "background-bubble-garden",
+      "background-glass-blobs",
+      "background-soft-mesh",
+      "background-dawn-halo"
+    ],
+    "blockFit": {}
+  }
+}

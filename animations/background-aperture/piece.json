@@ -58,7 +58,8 @@
       "background-ledger-lines",
       "background-pinstripe",
       "background-dot-matrix",
-      "background-isobar"
+      "background-isobar",
+      "background-upswing"
     ],
     "blockFit": {
       "base-plans-block": {

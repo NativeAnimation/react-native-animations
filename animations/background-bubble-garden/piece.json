@@ -56,7 +56,8 @@
       "background-constellation",
       "background-horizon-fade",
       "background-soft-mesh",
-      "background-pastel-haze"
+      "background-pastel-haze",
+      "background-simmer"
     ],
     "blockFit": {
       "base-onboarding-block": {

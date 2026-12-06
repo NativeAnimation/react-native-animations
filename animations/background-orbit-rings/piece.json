@@ -57,7 +57,9 @@
       "background-halo-spotlight",
       "background-blueprint",
       "background-radar-sweep",
-      "background-isobar"
+      "background-isobar",
+      "background-vinyl",
+      "background-upswing"
     ],
     "blockFit": {}
   }

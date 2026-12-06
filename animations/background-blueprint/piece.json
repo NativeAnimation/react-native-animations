@@ -62,7 +62,9 @@
       "background-orbit-rings",
       "background-ledger-lines",
       "background-aperture",
-      "background-isobar"
+      "background-isobar",
+      "background-vinyl",
+      "background-upswing"
     ],
     "blockFit": {
       "base-onboarding-block": {

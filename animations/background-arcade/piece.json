@@ -1,0 +1,75 @@
+{
+  "id": "background-arcade",
+  "title": "Arcade Background",
+  "component": "ArcadeBackground",
+  "kind": "background",
+  "family": "base",
+  "license": "MIT",
+  "files": ["ArcadeBackground.tsx", "index.ts", "LICENSE", "README.md"],
+  "registryDependencies": ["base-background", "base-theme"],
+  "platforms": {
+    "ios": "unverified",
+    "android": "unverified",
+    "web": "unverified"
+  },
+  "tags": [
+    "family-base",
+    "background",
+    "screen-onboarding",
+    "style-expressive-light",
+    "animated"
+  ],
+  "expoSdk": 58,
+  "dependencies": {},
+  "background": {
+    "schemaVersion": 1,
+    "screens": {
+      "primary": "onboarding",
+      "secondary": ["splash", "empty-state"]
+    },
+    "direction": "expressive-light",
+    "tone": ["energetic", "electric", "bold"],
+    "energy": "high",
+    "contentDensity": "medium",
+    "artSlot": {
+      "anchor": "top",
+      "y0": 0.04,
+      "y1": 0.48
+    },
+    "keywords": [
+      "arcade",
+      "video games",
+      "gaming",
+      "esports",
+      "neon",
+      "CRT",
+      "scan lines",
+      "social"
+    ],
+    "useWhen": [
+      "A game or esports welcome screen needs high-contrast neon color and fine CRT-like scan lines.",
+      "A young social product wants a vivid first impression while keeping onboarding copy in the lower half.",
+      "The theme accent can shift into two contrasting neon hues without using fixed brand colors."
+    ],
+    "avoidWhen": [
+      "The desired mood is soft, pastel, or gentle rather than high-contrast and electric.",
+      "Prominent text or controls need to sit over the upper-half artwork without a surface.",
+      "The screen already contains animated neon arcs or strong horizontal light bands."
+    ],
+    "pairsWith": [
+      "background-night-mesh",
+      "background-neon-arcs",
+      "background-festival-lights",
+      "background-candy-glow"
+    ],
+    "blockFit": {
+      "base-onboarding-block": {
+        "status": "fits",
+        "conditions": [
+          "Pass it as the block's `background` prop; the header, copy, and CTA sit on the opaque sheet.",
+          "Use `sheetTop=0.43` to show scan lines and neon color above the calm-zone start at y = 0.5."
+        ]
+      }
+    }
+  }
+}

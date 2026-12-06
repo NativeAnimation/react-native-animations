@@ -1,0 +1,76 @@
+{
+  "id": "background-vinyl",
+  "title": "Vinyl Background",
+  "component": "VinylBackground",
+  "kind": "background",
+  "family": "base",
+  "license": "MIT",
+  "files": ["VinylBackground.tsx", "index.ts", "LICENSE", "README.md"],
+  "registryDependencies": ["base-background", "base-theme"],
+  "platforms": {
+    "ios": "unverified",
+    "android": "unverified",
+    "web": "unverified"
+  },
+  "tags": [
+    "family-base",
+    "background",
+    "screen-paywall",
+    "style-precise-geometry",
+    "animated"
+  ],
+  "expoSdk": 58,
+  "dependencies": {},
+  "background": {
+    "schemaVersion": 1,
+    "screens": {
+      "primary": "paywall",
+      "secondary": ["onboarding", "splash"]
+    },
+    "direction": "precise-geometry",
+    "tone": ["immersive", "focused", "rhythmic"],
+    "energy": "medium",
+    "contentDensity": "low",
+    "artSlot": {
+      "anchor": "top",
+      "y0": 0.02,
+      "y1": 0.5
+    },
+    "keywords": [
+      "vinyl",
+      "record",
+      "music",
+      "podcast",
+      "audio",
+      "radio",
+      "listening",
+      "album"
+    ],
+    "useWhen": [
+      "An audio subscription paywall needs a close, tactile record surface behind its hero area.",
+      "Music, podcast, radio, or audiobook plans need a precise geometric alternative to broad color washes.",
+      "Keep plan copy, prices, and purchase actions in the lower calm zone or on an opaque sheet."
+    ],
+    "avoidWhen": [
+      "The screen needs a centered logo surrounded by evenly spaced rings.",
+      "The paywall already uses a large circular product image that would compete with the record grooves.",
+      "Most copy must sit in the upper half without an opaque surface."
+    ],
+    "pairsWith": [
+      "background-quiet-grid",
+      "background-soft-grid",
+      "background-orbit-rings",
+      "background-blueprint",
+      "background-ledger-lines"
+    ],
+    "blockFit": {
+      "base-plans-block": {
+        "status": "fits",
+        "conditions": [
+          "Pass it as the block's `background` prop; plan details and actions sit on the opaque sheet.",
+          "Use `sheetTop=0.43` to show the record texture above the calm-zone start at y = 0.48."
+        ]
+      }
+    }
+  }
+}

@@ -56,7 +56,8 @@
       "background-mist-bloom",
       "background-horizon-fade",
       "background-soft-mesh",
-      "background-moonrise"
+      "background-moonrise",
+      "background-simmer"
     ],
     "blockFit": {}
   }

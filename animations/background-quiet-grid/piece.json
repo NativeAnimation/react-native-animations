@@ -59,7 +59,8 @@
       "background-blueprint",
       "background-radar-sweep",
       "background-ledger-lines",
-      "background-isobar"
+      "background-isobar",
+      "background-vinyl"
     ],
     "blockFit": {
       "base-sign-in-block": {
