@@ -1,0 +1,70 @@
+{
+  "id": "background-moonrise",
+  "title": "Moonrise Background",
+  "component": "MoonriseBackground",
+  "kind": "background",
+  "family": "base",
+  "license": "MIT",
+  "files": ["MoonriseBackground.tsx", "index.ts", "LICENSE", "README.md"],
+  "registryDependencies": ["base-background", "base-theme"],
+  "platforms": {
+    "ios": "unverified",
+    "android": "unverified",
+    "web": "unverified"
+  },
+  "tags": [
+    "family-base",
+    "background",
+    "screen-splash",
+    "style-soft-atmosphere",
+    "animated"
+  ],
+  "expoSdk": 58,
+  "dependencies": {},
+  "background": {
+    "schemaVersion": 1,
+    "screens": {
+      "primary": "splash",
+      "secondary": ["empty-state"]
+    },
+    "direction": "soft-atmosphere",
+    "tone": ["quiet", "dreamy", "restful"],
+    "energy": "low",
+    "contentDensity": "low",
+    "artSlot": {
+      "anchor": "center",
+      "y0": 0.4,
+      "y1": 0.6,
+      "centerY": 0.5
+    },
+    "keywords": [
+      "moonrise",
+      "moonlight",
+      "night sky",
+      "sleep",
+      "meditation",
+      "night journal",
+      "alarm"
+    ],
+    "useWhen": [
+      "A sleep, meditation, night journal, or alarm app needs a quiet launch screen.",
+      "A centered logo no taller than one fifth of the screen needs clear space around it.",
+      "Use a single small moon-like accent glow with only a few faint upper-sky stars."
+    ],
+    "avoidWhen": [
+      "The brief asks for a dense star field or astronomy-led focal artwork.",
+      "The hero glow should rise from the bottom like a dawn horizon.",
+      "The splash needs energetic motion or multiple competing focal objects."
+    ],
+    "pairsWith": [
+      "background-horizon-fade",
+      "background-soft-mesh",
+      "background-glass-blobs",
+      "background-soft-ripples",
+      "background-pastel-haze",
+      "background-mist-bloom",
+      "background-dawn-halo"
+    ],
+    "blockFit": {}
+  }
+}

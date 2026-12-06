@@ -59,7 +59,8 @@
       "background-linen",
       "background-ink-bloom",
       "background-letterpress",
-      "background-watermark"
+      "background-watermark",
+      "background-chalkboard"
     ],
     "blockFit": {}
   }

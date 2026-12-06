@@ -1,0 +1,75 @@
+{
+  "id": "background-studio-light",
+  "title": "Studio Light Background",
+  "component": "StudioLightBackground",
+  "kind": "background",
+  "family": "base",
+  "license": "MIT",
+  "files": ["StudioLightBackground.tsx", "index.ts", "LICENSE", "README.md"],
+  "registryDependencies": ["base-background", "base-theme"],
+  "platforms": {
+    "ios": "unverified",
+    "android": "unverified",
+    "web": "unverified"
+  },
+  "tags": [
+    "family-base",
+    "background",
+    "screen-paywall",
+    "style-expressive-light",
+    "animated"
+  ],
+  "expoSdk": 58,
+  "dependencies": {},
+  "background": {
+    "schemaVersion": 1,
+    "screens": {
+      "primary": "paywall",
+      "secondary": ["onboarding", "sign-in"]
+    },
+    "direction": "expressive-light",
+    "tone": ["polished", "luminous", "premium"],
+    "energy": "medium",
+    "contentDensity": "medium",
+    "artSlot": { "anchor": "top", "y0": 0.04, "y1": 0.5 },
+    "keywords": [
+      "studio lighting",
+      "window light",
+      "product photography",
+      "fashion",
+      "beauty",
+      "premium store",
+      "product hero",
+      "paywall",
+      "upgrade"
+    ],
+    "useWhen": [
+      "A fashion, beauty, or product-store paywall needs a polished studio-photo mood.",
+      "A product hero sits in the upper half, with pricing and actions below the midpoint.",
+      "Two broad colored window lights should frame the product instead of drawing literal beams."
+    ],
+    "avoidWhen": [
+      "The screen needs one sharply focused spotlight or distinct stage rays.",
+      "Long copy must sit directly over the upper lights without an opaque surface.",
+      "The paywall should remain nearly static or understated."
+    ],
+    "pairsWith": [
+      "background-night-mesh",
+      "background-bias-stripes",
+      "background-conic-burst",
+      "background-stage-beams",
+      "background-candy-glow",
+      "background-festival-lights",
+      "background-pulse-beam"
+    ],
+    "blockFit": {
+      "base-plans-block": {
+        "status": "fits",
+        "conditions": [
+          "Pass it as the block's `background`; plan copy and purchase actions remain on the opaque sheet.",
+          "Use `sheetTop=0.53` to reveal the window lights above the calm-zone start at y = 0.52."
+        ]
+      }
+    }
+  }
+}

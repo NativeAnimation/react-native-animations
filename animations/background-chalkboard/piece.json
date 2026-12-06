@@ -1,0 +1,66 @@
+{
+  "id": "background-chalkboard",
+  "title": "Chalkboard Background",
+  "component": "ChalkboardBackground",
+  "kind": "background",
+  "family": "base",
+  "license": "MIT",
+  "files": ["ChalkboardBackground.tsx", "index.ts", "LICENSE", "README.md"],
+  "registryDependencies": ["base-background", "base-theme"],
+  "platforms": {
+    "ios": "unverified",
+    "android": "unverified",
+    "web": "unverified"
+  },
+  "tags": [
+    "family-base",
+    "background",
+    "screen-empty-state",
+    "style-editorial-texture"
+  ],
+  "expoSdk": 58,
+  "dependencies": {},
+  "background": {
+    "schemaVersion": 1,
+    "screens": {
+      "primary": "empty-state",
+      "secondary": ["onboarding", "sign-in"]
+    },
+    "direction": "editorial-texture",
+    "tone": ["scholarly", "tactile", "studious"],
+    "energy": "low",
+    "contentDensity": "low",
+    "artSlot": { "anchor": "center", "y0": 0.29, "y1": 0.71, "centerY": 0.5 },
+    "keywords": [
+      "chalkboard",
+      "blackboard",
+      "chalk dust",
+      "school grid",
+      "education",
+      "language learning",
+      "homework",
+      "courses",
+      "empty state"
+    ],
+    "useWhen": [
+      "An education, language-learning, homework, or course app needs a tactile empty state.",
+      "A centered icon and one or two short lines should sit in a calm middle area.",
+      "A dusty board texture should feel softer than a crisp technical grid or dotted paper."
+    ],
+    "avoidWhen": [
+      "The screen needs a bright playful illustration or a clean white paper surface.",
+      "Long copy or controls must sit directly over the center texture.",
+      "The brand needs precise, high-contrast grid lines."
+    ],
+    "pairsWith": [
+      "background-paper-dots",
+      "background-topo-lines",
+      "background-film-grain",
+      "background-linen",
+      "background-letterpress",
+      "background-terrain-calm",
+      "background-ink-bloom"
+    ],
+    "blockFit": {}
+  }
+}

@@ -58,7 +58,9 @@
       "background-ink-bloom",
       "background-riso-print",
       "background-letterpress",
-      "background-watermark"
+      "background-watermark",
+      "background-canopy",
+      "background-chalkboard"
     ],
     "blockFit": {
       "base-onboarding-block": {

@@ -60,7 +60,8 @@
       "background-linen",
       "background-ink-bloom",
       "background-letterpress",
-      "background-watermark"
+      "background-watermark",
+      "background-canopy"
     ],
     "blockFit": {
       "base-onboarding-block": {

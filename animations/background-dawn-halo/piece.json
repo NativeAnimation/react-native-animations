@@ -55,7 +55,8 @@
     "pairsWith": [
       "background-mist-bloom",
       "background-horizon-fade",
-      "background-soft-mesh"
+      "background-soft-mesh",
+      "background-moonrise"
     ],
     "blockFit": {}
   }

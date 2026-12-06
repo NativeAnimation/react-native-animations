@@ -1,0 +1,79 @@
+{
+  "id": "background-canopy",
+  "title": "Canopy Background",
+  "component": "CanopyBackground",
+  "kind": "background",
+  "family": "base",
+  "license": "MIT",
+  "files": ["CanopyBackground.tsx", "index.ts", "LICENSE", "README.md"],
+  "registryDependencies": ["base-background", "base-theme"],
+  "platforms": {
+    "ios": "unverified",
+    "android": "unverified",
+    "web": "unverified"
+  },
+  "tags": [
+    "family-base",
+    "background",
+    "screen-onboarding",
+    "style-editorial-texture",
+    "animated"
+  ],
+  "expoSdk": 58,
+  "dependencies": {},
+  "background": {
+    "schemaVersion": 1,
+    "screens": {
+      "primary": "onboarding",
+      "secondary": ["splash", "sign-in"]
+    },
+    "direction": "editorial-texture",
+    "tone": ["organic", "sunlit", "tactile"],
+    "energy": "low",
+    "contentDensity": "low",
+    "artSlot": {
+      "anchor": "top",
+      "y0": 0.04,
+      "y1": 0.43
+    },
+    "keywords": [
+      "canopy",
+      "dappled light",
+      "sun patches",
+      "leaves",
+      "outdoors",
+      "hiking",
+      "travel",
+      "gardening"
+    ],
+    "useWhen": [
+      "Outdoor, hiking, travel, gardening, or nature apps need a calm first-run welcome.",
+      "Keep a small illustration or mark in the upper third and headline, copy, and action below it.",
+      "A tactile editorial texture should feel natural without drawing literal leaves."
+    ],
+    "avoidWhen": [
+      "The screen needs a bright, playful field of bubbles or saturated party lights.",
+      "The hero art fills the upper third or text must sit there.",
+      "The brand needs a crisp geometric or high-energy technical look."
+    ],
+    "pairsWith": [
+      "background-topo-lines",
+      "background-film-grain",
+      "background-halftone",
+      "background-linen",
+      "background-ink-bloom",
+      "background-letterpress",
+      "background-watermark",
+      "background-chalkboard"
+    ],
+    "blockFit": {
+      "base-onboarding-block": {
+        "status": "fits",
+        "conditions": [
+          "Pass it as the block's `background` prop; the header and all text sit on the opaque sheet below `sheetTop`.",
+          "Use `sheetTop=0.56` to reveal the upper canopy artwork before its calm zone starts at y = 0.5."
+        ]
+      }
+    }
+  }
+}

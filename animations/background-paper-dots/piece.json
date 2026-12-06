@@ -56,7 +56,8 @@
       "background-ink-bloom",
       "background-riso-print",
       "background-letterpress",
-      "background-watermark"
+      "background-watermark",
+      "background-chalkboard"
     ],
     "blockFit": {}
   }
