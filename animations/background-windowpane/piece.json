@@ -1,0 +1,75 @@
+{
+  "id": "background-windowpane",
+  "title": "Windowpane Background",
+  "component": "WindowpaneBackground",
+  "kind": "background",
+  "family": "base",
+  "license": "MIT",
+  "files": ["WindowpaneBackground.tsx", "index.ts", "LICENSE", "README.md"],
+  "registryDependencies": ["base-background", "base-theme"],
+  "platforms": {
+    "ios": "unverified",
+    "android": "unverified",
+    "web": "unverified"
+  },
+  "tags": [
+    "family-base",
+    "background",
+    "screen-onboarding",
+    "style-editorial-texture",
+    "animated"
+  ],
+  "expoSdk": 58,
+  "dependencies": {},
+  "background": {
+    "schemaVersion": 1,
+    "screens": {
+      "primary": "onboarding",
+      "secondary": ["sign-in", "empty-state"]
+    },
+    "direction": "editorial-texture",
+    "tone": ["residential", "warm", "unhurried"],
+    "energy": "low",
+    "contentDensity": "medium",
+    "artSlot": { "anchor": "top", "y0": 0.06, "y1": 0.42 },
+    "keywords": [
+      "home",
+      "real estate",
+      "interior design",
+      "rental",
+      "apartment",
+      "window light",
+      "paper grain",
+      "slow living",
+      "welcome"
+    ],
+    "useWhen": [
+      "A home, real estate, interior design, rental, or slow-living app needs a soft welcome screen.",
+      "A small illustration or brand mark belongs in the upper half, with onboarding copy and an action below y = 0.5.",
+      "Paired window light and a tactile paper surface suit the brand better than scattered sunlight or woven fabric."
+    ],
+    "avoidWhen": [
+      "The screen needs a bright, high-energy first impression or a large saturated illustration.",
+      "Long copy must sit above the middle of the screen.",
+      "The brand needs a crisp architectural grid across the whole screen."
+    ],
+    "pairsWith": [
+      "background-film-grain",
+      "background-topo-lines",
+      "background-linen",
+      "background-letterpress",
+      "background-riso-print",
+      "background-paper-dots",
+      "background-watermark"
+    ],
+    "blockFit": {
+      "base-onboarding-block": {
+        "status": "fits",
+        "conditions": [
+          "Pass it as the block's `background` prop; the header and all text sit on the opaque sheet below `sheetTop`.",
+          "Use `sheetTop=0.54` to reveal the window light above the calm zone, which starts at y = 0.5; short containers automatically move the sheet up to 0.2."
+        ]
+      }
+    }
+  }
+}

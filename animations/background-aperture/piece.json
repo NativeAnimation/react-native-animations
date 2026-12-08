@@ -59,7 +59,8 @@
       "background-pinstripe",
       "background-dot-matrix",
       "background-isobar",
-      "background-upswing"
+      "background-upswing",
+      "background-flightpath"
     ],
     "blockFit": {
       "base-plans-block": {

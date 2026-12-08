@@ -60,7 +60,8 @@
       "background-letterpress",
       "background-watermark",
       "background-canopy",
-      "background-chalkboard"
+      "background-chalkboard",
+      "background-windowpane"
     ],
     "blockFit": {
       "base-onboarding-block": {

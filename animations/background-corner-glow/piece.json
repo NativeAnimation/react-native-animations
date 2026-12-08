@@ -49,7 +49,8 @@
       "background-soft-mesh",
       "background-horizon-fade",
       "background-twin-halos",
-      "background-velvet-dusk"
+      "background-velvet-dusk",
+      "background-blush"
     ],
     "blockFit": {
       "base-sign-in-block": {

@@ -58,7 +58,8 @@
       "background-film-grain",
       "background-paper-dots",
       "background-letterpress",
-      "background-watermark"
+      "background-watermark",
+      "background-windowpane"
     ],
     "blockFit": {
       "base-plans-block": {

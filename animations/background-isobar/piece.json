@@ -62,7 +62,8 @@
       "background-radar-sweep",
       "background-dot-matrix",
       "background-orbit-rings",
-      "background-ledger-lines"
+      "background-ledger-lines",
+      "background-flightpath"
     ],
     "blockFit": {}
   }

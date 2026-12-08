@@ -59,7 +59,8 @@
       "background-radar-sweep",
       "background-isobar",
       "background-vinyl",
-      "background-upswing"
+      "background-upswing",
+      "background-flightpath"
     ],
     "blockFit": {}
   }

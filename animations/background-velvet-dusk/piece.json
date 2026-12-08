@@ -52,7 +52,8 @@
       "background-horizon-fade",
       "background-corner-glow",
       "background-mist-bloom",
-      "background-ink-bloom"
+      "background-ink-bloom",
+      "background-blush"
     ],
     "blockFit": {
       "base-plans-block": {

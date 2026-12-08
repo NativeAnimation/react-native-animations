@@ -1,0 +1,73 @@
+{
+  "id": "background-blush",
+  "title": "Blush Background",
+  "component": "BlushBackground",
+  "kind": "background",
+  "family": "base",
+  "license": "MIT",
+  "files": ["BlushBackground.tsx", "index.ts", "LICENSE", "README.md"],
+  "registryDependencies": ["base-background", "base-theme"],
+  "platforms": {
+    "ios": "unverified",
+    "android": "unverified",
+    "web": "unverified"
+  },
+  "tags": [
+    "family-base",
+    "background",
+    "screen-paywall",
+    "style-soft-atmosphere",
+    "animated"
+  ],
+  "expoSdk": 58,
+  "dependencies": {},
+  "background": {
+    "schemaVersion": 1,
+    "screens": {
+      "primary": "paywall",
+      "secondary": ["onboarding", "splash"]
+    },
+    "direction": "soft-atmosphere",
+    "tone": ["romantic", "tender", "celebratory"],
+    "energy": "low",
+    "contentDensity": "high",
+    "artSlot": { "anchor": "top", "y0": 0.02, "y1": 0.46 },
+    "keywords": [
+      "dating",
+      "couples",
+      "wedding",
+      "anniversary",
+      "gifts",
+      "congratulations",
+      "romance",
+      "paywall"
+    ],
+    "useWhen": [
+      "A dating, wedding, gifting, or celebration app needs a warm upgrade moment.",
+      "Two broad theme-colored lights should meet above plan details in the lower half.",
+      "A paywall has an opaque sheet or keeps its copy inside the lower calm zone."
+    ],
+    "avoidWhen": [
+      "The screen needs two distinct, crisp focal halos or a multi-color mesh.",
+      "Text or controls must sit freely in the colorful upper half.",
+      "The brand needs a strictly monochrome or corporate surface."
+    ],
+    "pairsWith": [
+      "background-soft-mesh",
+      "background-velvet-dusk",
+      "background-corner-glow",
+      "background-glass-blobs",
+      "background-pastel-haze",
+      "background-dawn-halo"
+    ],
+    "blockFit": {
+      "base-plans-block": {
+        "status": "fits",
+        "conditions": [
+          "Pass it as the block's `background` prop; the header and plan details sit on the opaque sheet.",
+          "Use `sheetTop=0.46` to reveal the meeting clouds above the sheet; short containers may move the sheet upward."
+        ]
+      }
+    }
+  }
+}

@@ -60,7 +60,8 @@
       "background-quiet-grid",
       "background-dot-matrix",
       "background-orbit-rings",
-      "background-isobar"
+      "background-isobar",
+      "background-flightpath"
     ],
     "blockFit": {
       "base-plans-block": {

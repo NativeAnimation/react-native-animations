@@ -1,0 +1,67 @@
+{
+  "id": "background-flightpath",
+  "title": "Flightpath Background",
+  "component": "FlightpathBackground",
+  "kind": "background",
+  "family": "base",
+  "license": "MIT",
+  "files": ["FlightpathBackground.tsx", "index.ts", "LICENSE", "README.md"],
+  "registryDependencies": ["base-background", "base-theme"],
+  "platforms": {
+    "ios": "unverified",
+    "android": "unverified",
+    "web": "unverified"
+  },
+  "tags": [
+    "family-base",
+    "background",
+    "screen-splash",
+    "style-precise-geometry",
+    "animated"
+  ],
+  "expoSdk": 58,
+  "dependencies": {},
+  "background": {
+    "schemaVersion": 1,
+    "screens": {
+      "primary": "splash",
+      "secondary": ["empty-state", "onboarding"]
+    },
+    "direction": "precise-geometry",
+    "tone": ["adventurous", "connected", "dependable"],
+    "energy": "low",
+    "contentDensity": "low",
+    "artSlot": { "anchor": "center", "y0": 0.31, "y1": 0.53, "centerY": 0.42 },
+    "keywords": [
+      "travel",
+      "airline",
+      "flight routes",
+      "booking",
+      "shipping",
+      "delivery",
+      "logistics",
+      "map",
+      "splash screen"
+    ],
+    "useWhen": [
+      "A travel, airline, booking, shipping, or logistics app needs a route-themed launch screen.",
+      "A centered logo with at most one short line fits inside a calm zone around y = 0.39–0.61.",
+      "Diagonal arcs should enter from below and left and lead toward destination lights on the right."
+    ],
+    "avoidWhen": [
+      "The logo or copy needs a large, uninterrupted central spotlight.",
+      "The app needs orbit rings centered on its logo or a full-screen geographic map.",
+      "The splash includes controls, dense copy, or an action that needs a lower calm zone."
+    ],
+    "pairsWith": [
+      "background-orbit-rings",
+      "background-pulse-rings",
+      "background-blueprint",
+      "background-isobar",
+      "background-radar-sweep",
+      "background-aperture",
+      "background-quiet-grid"
+    ],
+    "blockFit": {}
+  }
+}

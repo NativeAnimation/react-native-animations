@@ -61,7 +61,8 @@
       "background-linen",
       "background-letterpress",
       "background-paper-dots",
-      "background-terrain-calm"
+      "background-terrain-calm",
+      "background-windowpane"
     ],
     "blockFit": {}
   }

@@ -63,7 +63,8 @@
       "background-ledger-lines",
       "background-riso-print",
       "background-watermark",
-      "background-chalkboard"
+      "background-chalkboard",
+      "background-windowpane"
     ],
     "blockFit": {
       "base-sign-in-block": {

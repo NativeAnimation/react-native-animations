@@ -49,7 +49,8 @@
       "background-orbit-rings",
       "background-dot-matrix",
       "background-quiet-grid",
-      "background-isobar"
+      "background-isobar",
+      "background-flightpath"
     ],
     "blockFit": {}
   }

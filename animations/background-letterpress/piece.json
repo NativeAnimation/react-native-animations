@@ -62,7 +62,8 @@
       "background-terrain-calm",
       "background-ink-bloom",
       "background-watermark",
-      "background-chalkboard"
+      "background-chalkboard",
+      "background-windowpane"
     ],
     "blockFit": {
       "base-sign-in-block": {

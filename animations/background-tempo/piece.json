@@ -1,0 +1,66 @@
+{
+  "id": "background-tempo",
+  "title": "Tempo Background",
+  "component": "TempoBackground",
+  "kind": "background",
+  "family": "base",
+  "license": "MIT",
+  "files": ["TempoBackground.tsx", "index.ts", "LICENSE", "README.md"],
+  "registryDependencies": ["base-background", "base-theme"],
+  "platforms": {
+    "ios": "unverified",
+    "android": "unverified",
+    "web": "unverified"
+  },
+  "tags": [
+    "family-base",
+    "background",
+    "screen-empty-state",
+    "style-expressive-light"
+  ],
+  "expoSdk": 58,
+  "dependencies": {},
+  "background": {
+    "schemaVersion": 1,
+    "screens": {
+      "primary": "empty-state",
+      "secondary": ["onboarding", "splash"]
+    },
+    "direction": "expressive-light",
+    "tone": ["athletic", "driven", "energetic"],
+    "energy": "high",
+    "contentDensity": "high",
+    "artSlot": { "anchor": "center", "y0": 0.35, "y1": 0.65, "centerY": 0.5 },
+    "keywords": [
+      "running",
+      "workout",
+      "fitness",
+      "gym",
+      "training",
+      "exercise",
+      "habit tracker",
+      "speed lines",
+      "movement"
+    ],
+    "useWhen": [
+      "A running, gym, workout, training, or habit app needs an energetic all-clear or no-activity state.",
+      "A centered icon with one or two short lines should stay readable between two colorful corner accents.",
+      "Fine diagonal motion marks fit better than full-screen bands or a moving background."
+    ],
+    "avoidWhen": [
+      "The empty state needs a very quiet editorial or paper-like surface.",
+      "The message or action is pinned to a corner where the stripes and glow sit.",
+      "The brand needs broad full-screen stripes or continuous animation."
+    ],
+    "pairsWith": [
+      "background-aurora-veil",
+      "background-stage-beams",
+      "background-pulse-beam",
+      "background-sunburst",
+      "background-vivid-wash",
+      "background-festival-lights",
+      "background-bias-stripes"
+    ],
+    "blockFit": {}
+  }
+}

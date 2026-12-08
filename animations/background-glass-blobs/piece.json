@@ -57,7 +57,8 @@
       "background-horizon-fade",
       "background-mist-bloom",
       "background-moonrise",
-      "background-simmer"
+      "background-simmer",
+      "background-blush"
     ],
     "blockFit": {
       "base-sign-in-block": {

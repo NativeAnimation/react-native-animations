@@ -60,7 +60,8 @@
       "background-radar-sweep",
       "background-ledger-lines",
       "background-isobar",
-      "background-vinyl"
+      "background-vinyl",
+      "background-flightpath"
     ],
     "blockFit": {
       "base-sign-in-block": {

@@ -61,7 +61,8 @@
       "background-ink-bloom",
       "background-letterpress",
       "background-watermark",
-      "background-canopy"
+      "background-canopy",
+      "background-windowpane"
     ],
     "blockFit": {
       "base-onboarding-block": {
